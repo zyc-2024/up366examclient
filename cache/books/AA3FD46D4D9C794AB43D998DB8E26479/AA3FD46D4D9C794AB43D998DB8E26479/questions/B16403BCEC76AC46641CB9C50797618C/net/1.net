@@ -1,0 +1,199 @@
+{
+    "version": "1.0.0",
+    "phone_type": "cmu",
+    "net_type": "single",
+    "texts": [
+        "List two reasons why young people are interested in the new Chinese style clothing."
+    ],
+    "sentences": [
+        {
+            "text": "List two reasons why young people are interested in the new Chinese style clothing.",
+            "words": [
+                {
+                    "text": "List",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "L_B IH1_I S_I T_E",
+                            "ipa": "l ɪ s t"
+                        }
+                    ]
+                },
+                {
+                    "text": "two",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "T_B UW1_E",
+                            "ipa": "t uː"
+                        }
+                    ]
+                },
+                {
+                    "text": "reasons",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "R_B IY1_I Z_I AH0_I N_I Z_E",
+                            "ipa": "ˈ r iː z ə n z"
+                        },
+                        {
+                            "cmu": "R_B IY1_I Z_I N_I Z_E",
+                            "ipa": "r iː z n z"
+                        }
+                    ]
+                },
+                {
+                    "text": "why",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "W_B AY1_E",
+                            "ipa": "w aɪ"
+                        }
+                    ]
+                },
+                {
+                    "text": "young",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "Y_B AH1_I NG_E",
+                            "ipa": "j ʌ ŋ"
+                        }
+                    ]
+                },
+                {
+                    "text": "people",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "P_B IY1_I P_I L_E",
+                            "ipa": "p iː p l"
+                        },
+                        {
+                            "cmu": "P_B IY1_I P_I AH0_I L_E",
+                            "ipa": "ˈ p iː p ə l"
+                        }
+                    ]
+                },
+                {
+                    "text": "are",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "AH0_S",
+                            "ipa": "ə"
+                        },
+                        {
+                            "cmu": "ER0_S",
+                            "ipa": "ə r"
+                        },
+                        {
+                            "cmu": "AA1_B R_E",
+                            "ipa": "ɑː"
+                        },
+                        {
+                            "cmu": "AA1_B R_I R_E",
+                            "ipa": "ɑː r"
+                        }
+                    ]
+                },
+                {
+                    "text": "interested",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "IH1_B N_I T_I R_I AH0_I S_I T_I IH0_I D_E",
+                            "ipa": "ˈ ɪ n t r ə s t ɪ d"
+                        },
+                        {
+                            "cmu": "IH1_B N_I T_I R_I EH0_I S_I T_I IH0_I D_E",
+                            "ipa": "ˈ ɪ n t r e s t ɪ d"
+                        }
+                    ]
+                },
+                {
+                    "text": "in",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "IH0_B N_E",
+                            "ipa": "ɪ n"
+                        }
+                    ]
+                },
+                {
+                    "text": "the",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "DH_S",
+                            "ipa": "ð"
+                        },
+                        {
+                            "cmu": "DH_B AH0_E",
+                            "ipa": "ð ə"
+                        },
+                        {
+                            "cmu": "DH_B IY0_E",
+                            "ipa": "ð i"
+                        },
+                        {
+                            "cmu": "DH_B IY1_E",
+                            "ipa": "ð iː"
+                        }
+                    ]
+                },
+                {
+                    "text": "new",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "N_B UW1_E",
+                            "ipa": "n uː"
+                        },
+                        {
+                            "cmu": "N_B Y_I UW1_E",
+                            "ipa": "n j uː"
+                        }
+                    ]
+                },
+                {
+                    "text": "Chinese",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "CH_B AY0_I N_I IY1_I Z_E",
+                            "ipa": "tʃ aɪ ˈ n iː z"
+                        }
+                    ]
+                },
+                {
+                    "text": "style",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "S_B T_I AY1_I L_E",
+                            "ipa": "s t aɪ l"
+                        },
+                        {
+                            "cmu": "S_B D_I AY1_I L_E",
+                            "ipa": "s d aɪ l"
+                        }
+                    ]
+                },
+                {
+                    "text": "clothing",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "K_B L_I OW1_I DH_I IH0_I NG_E",
+                            "ipa": "ˈ k l əʊ ð ɪ ŋ"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

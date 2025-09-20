@@ -1,0 +1,541 @@
+{
+    "Type": "parta",
+    "SubType": "ReadAloud",
+    "QuestionType": "Repeat",
+    "Version": "1.0",
+    "Area": "beijing",
+    "LearnPeriod": "SeniorHigh",
+    "ResponseMode": "ReadAloud",
+    "ConfusedWord": 0,
+    "DecoderType": "FA",
+    "Data": {
+        "sentences": [
+            {
+                "sent_longsil_num": 0,
+                "text": "Generation Z in China is embracing the new Chinese style, a fashion trend that combines traditional Chinese elements and modern designs.",
+                "words": [
+                    "Generation",
+                    "Z",
+                    "in",
+                    "China",
+                    "is",
+                    "embracing",
+                    "the",
+                    "new",
+                    "Chinese",
+                    "style",
+                    "a",
+                    "fashion",
+                    "trend",
+                    "that",
+                    "combines",
+                    "traditional",
+                    "Chinese",
+                    "elements",
+                    "and",
+                    "modern",
+                    "designs"
+                ],
+                "sense_group": [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2
+                ],
+                "special": [],
+                "punctuation_index": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2
+                ],
+                "punctuation_type": [
+                    ", ",
+                    "."
+                ]
+            },
+            {
+                "sent_longsil_num": 0,
+                "text": "To satisfy diverse needs, clothes in this new Chinese style now come in various lengths, and the fabrics have progressed from heavy wool to lighter materials like cotton. ",
+                "words": [
+                    "To",
+                    "satisfy",
+                    "diverse",
+                    "needs",
+                    "clothes",
+                    "in",
+                    "this",
+                    "new",
+                    "Chinese",
+                    "style",
+                    "now",
+                    "come",
+                    "in",
+                    "various",
+                    "lengths",
+                    "and",
+                    "the",
+                    "fabrics",
+                    "have",
+                    "progressed",
+                    "from",
+                    "heavy",
+                    "wool",
+                    "to",
+                    "lighter",
+                    "materials",
+                    "like",
+                    "cotton"
+                ],
+                "sense_group": [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2
+                ],
+                "special": [],
+                "punctuation_index": [
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2
+                ],
+                "punctuation_type": [
+                    ", ",
+                    ". "
+                ]
+            },
+            {
+                "sent_longsil_num": 0,
+                "text": "One example is the horse-face skirt, which has been reimagined in modern fashion, making it more adaptable and appealing to a broader audience.",
+                "words": [
+                    "One",
+                    "example",
+                    "is",
+                    "the",
+                    "horse",
+                    "face",
+                    "skirt",
+                    "which",
+                    "has",
+                    "been",
+                    "reimagined",
+                    "in",
+                    "modern",
+                    "fashion",
+                    "making",
+                    "it",
+                    "more",
+                    "adaptable",
+                    "and",
+                    "appealing",
+                    "to",
+                    "a",
+                    "broader",
+                    "audience"
+                ],
+                "sense_group": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    2
+                ],
+                "special": [],
+                "punctuation_index": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2
+                ],
+                "punctuation_type": [
+                    ", ",
+                    "."
+                ]
+            },
+            {
+                "sent_longsil_num": 0,
+                "text": "Young people are drawn to new Chinese style clothing for several reasons. ",
+                "words": [
+                    "Young",
+                    "people",
+                    "are",
+                    "drawn",
+                    "to",
+                    "new",
+                    "Chinese",
+                    "style",
+                    "clothing",
+                    "for",
+                    "several",
+                    "reasons"
+                ],
+                "sense_group": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    2
+                ],
+                "special": [],
+                "punctuation_index": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "punctuation_type": [
+                    ". "
+                ]
+            },
+            {
+                "sent_longsil_num": 0,
+                "text": "First, it allows them to express their cultural pride in a modern way. ",
+                "words": [
+                    "First",
+                    "it",
+                    "allows",
+                    "them",
+                    "to",
+                    "express",
+                    "their",
+                    "cultural",
+                    "pride",
+                    "in",
+                    "a",
+                    "modern",
+                    "way"
+                ],
+                "sense_group": [
+                    2,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    2
+                ],
+                "special": [],
+                "punctuation_index": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2
+                ],
+                "punctuation_type": [
+                    ", ",
+                    ". "
+                ]
+            },
+            {
+                "sent_longsil_num": 0,
+                "text": "Second, it is suitable for both casual and formal occasions. ",
+                "words": [
+                    "Second",
+                    "it",
+                    "is",
+                    "suitable",
+                    "for",
+                    "both",
+                    "casual",
+                    "and",
+                    "formal",
+                    "occasions"
+                ],
+                "sense_group": [
+                    2,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2
+                ],
+                "special": [],
+                "punctuation_index": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2
+                ],
+                "punctuation_type": [
+                    ", ",
+                    ". "
+                ]
+            },
+            {
+                "sent_longsil_num": 0,
+                "text": "Lastly, the delicate patterns give the outfits a special appeal, allowing individuals to showcase their personal style.",
+                "words": [
+                    "Lastly",
+                    "the",
+                    "delicate",
+                    "patterns",
+                    "give",
+                    "the",
+                    "outfits",
+                    "a",
+                    "special",
+                    "appeal",
+                    "allowing",
+                    "individuals",
+                    "to",
+                    "showcase",
+                    "their",
+                    "personal",
+                    "style"
+                ],
+                "sense_group": [
+                    2,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2
+                ],
+                "special": [],
+                "punctuation_index": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2
+                ],
+                "punctuation_type": [
+                    ", ",
+                    "."
+                ]
+            }
+        ],
+        "ignore_confuse_word": [
+            {
+                "word": "is",
+                "ignor_list": [
+                    "it"
+                ]
+            },
+            {
+                "word": "trend",
+                "ignor_list": [
+                    "trained"
+                ]
+            },
+            {
+                "word": "diverse",
+                "ignor_list": [
+                    "divers"
+                ]
+            },
+            {
+                "word": "this",
+                "ignor_list": [
+                    "these"
+                ]
+            },
+            {
+                "word": "is",
+                "ignor_list": [
+                    "it"
+                ]
+            },
+            {
+                "word": "horse",
+                "ignor_list": [
+                    "house"
+                ]
+            },
+            {
+                "word": "is",
+                "ignor_list": [
+                    "it"
+                ]
+            }
+        ]
+    },
+    "QuestionTypeV3": "ParagraphReadAloud",
+    "ContentType": "Paragraph",
+    "MilyToken": "xNsakJ24ds4xSJDT"
+}

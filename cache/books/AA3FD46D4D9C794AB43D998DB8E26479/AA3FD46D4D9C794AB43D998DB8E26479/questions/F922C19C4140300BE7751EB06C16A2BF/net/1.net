@@ -1,0 +1,117 @@
+{
+    "version": "1.0.0",
+    "phone_type": "cmu",
+    "net_type": "single",
+    "texts": [
+        "What does the new Chinese style combine?"
+    ],
+    "sentences": [
+        {
+            "text": "What does the new Chinese style combine?",
+            "words": [
+                {
+                    "text": "What",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "W_B AA1_I R_I T_E",
+                            "ipa": "w ɑː t"
+                        },
+                        {
+                            "cmu": "W_B AA1_I T_E",
+                            "ipa": "w ɒ t"
+                        },
+                        {
+                            "cmu": "W_B AH1_I T_E",
+                            "ipa": "w ʌ t"
+                        }
+                    ]
+                },
+                {
+                    "text": "does",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "D_B AH1_I Z_E",
+                            "ipa": "d ʌ z"
+                        }
+                    ]
+                },
+                {
+                    "text": "the",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "DH_S",
+                            "ipa": "ð"
+                        },
+                        {
+                            "cmu": "DH_B AH0_E",
+                            "ipa": "ð ə"
+                        },
+                        {
+                            "cmu": "DH_B IY0_E",
+                            "ipa": "ð i"
+                        },
+                        {
+                            "cmu": "DH_B IY1_E",
+                            "ipa": "ð iː"
+                        }
+                    ]
+                },
+                {
+                    "text": "new",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "N_B UW1_E",
+                            "ipa": "n uː"
+                        },
+                        {
+                            "cmu": "N_B Y_I UW1_E",
+                            "ipa": "n j uː"
+                        }
+                    ]
+                },
+                {
+                    "text": "Chinese",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "CH_B AY0_I N_I IY1_I Z_E",
+                            "ipa": "tʃ aɪ ˈ n iː z"
+                        }
+                    ]
+                },
+                {
+                    "text": "style",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "S_B T_I AY1_I L_E",
+                            "ipa": "s t aɪ l"
+                        },
+                        {
+                            "cmu": "S_B D_I AY1_I L_E",
+                            "ipa": "s d aɪ l"
+                        }
+                    ]
+                },
+                {
+                    "text": "combine",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "K_B AA1_I M_I B_I AY0_I N_E",
+                            "ipa": "ˈ k ɒ m b aɪ n"
+                        },
+                        {
+                            "cmu": "K_B AH0_I M_I B_I AY1_I N_E",
+                            "ipa": "k ə m ˈ b aɪ n"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

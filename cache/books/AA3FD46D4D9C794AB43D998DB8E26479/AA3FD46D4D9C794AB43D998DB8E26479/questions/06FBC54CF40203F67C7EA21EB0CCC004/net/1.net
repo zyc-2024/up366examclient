@@ -1,0 +1,151 @@
+{
+    "version": "1.0.0",
+    "phone_type": "cmu",
+    "net_type": "single",
+    "texts": [
+        "How do the new Chinese style clothes satisfy diverse needs?"
+    ],
+    "sentences": [
+        {
+            "text": "How do the new Chinese style clothes satisfy diverse needs?",
+            "words": [
+                {
+                    "text": "How",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "HH_B AW1_E",
+                            "ipa": "h aʊ"
+                        }
+                    ]
+                },
+                {
+                    "text": "do",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "D_B UW1_E",
+                            "ipa": "d uː"
+                        },
+                        {
+                            "cmu": "D_B UH1_E",
+                            "ipa": "d ʊ"
+                        },
+                        {
+                            "cmu": "D_B AH0_E",
+                            "ipa": "d ə"
+                        }
+                    ]
+                },
+                {
+                    "text": "the",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "DH_S",
+                            "ipa": "ð"
+                        },
+                        {
+                            "cmu": "DH_B AH0_E",
+                            "ipa": "ð ə"
+                        },
+                        {
+                            "cmu": "DH_B IY0_E",
+                            "ipa": "ð i"
+                        },
+                        {
+                            "cmu": "DH_B IY1_E",
+                            "ipa": "ð iː"
+                        }
+                    ]
+                },
+                {
+                    "text": "new",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "N_B UW1_E",
+                            "ipa": "n uː"
+                        },
+                        {
+                            "cmu": "N_B Y_I UW1_E",
+                            "ipa": "n j uː"
+                        }
+                    ]
+                },
+                {
+                    "text": "Chinese",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "CH_B AY0_I N_I IY1_I Z_E",
+                            "ipa": "tʃ aɪ ˈ n iː z"
+                        }
+                    ]
+                },
+                {
+                    "text": "style",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "S_B T_I AY1_I L_E",
+                            "ipa": "s t aɪ l"
+                        },
+                        {
+                            "cmu": "S_B D_I AY1_I L_E",
+                            "ipa": "s d aɪ l"
+                        }
+                    ]
+                },
+                {
+                    "text": "clothes",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "K_B L_I OW1_I DH_I Z_E",
+                            "ipa": "k l əʊ ð z"
+                        },
+                        {
+                            "cmu": "K_B L_I OW1_I Z_E",
+                            "ipa": "k l əʊ z"
+                        }
+                    ]
+                },
+                {
+                    "text": "satisfy",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "S_B AE1_I T_I IH0_I S_I F_I AY0_E",
+                            "ipa": "ˈ s æ t ɪ s f aɪ"
+                        }
+                    ]
+                },
+                {
+                    "text": "diverse",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "D_B AY0_I V_I ER1_I S_E",
+                            "ipa": "d aɪ ˈ v ɜː s"
+                        },
+                        {
+                            "cmu": "D_B AY0_I V_I ER1_I R_I S_E",
+                            "ipa": "d aɪ ˈ v ɜː r s"
+                        }
+                    ]
+                },
+                {
+                    "text": "needs",
+                    "keyinfo": "O",
+                    "pronunciations": [
+                        {
+                            "cmu": "N_B IY1_I D_I Z_E",
+                            "ipa": "n iː d z"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

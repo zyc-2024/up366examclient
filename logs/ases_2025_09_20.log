@@ -1,0 +1,2527 @@
+09/20/25 08:47:56.837 INFO [LOG]Open end. [err_code=0]      [polly::Log::Open():/log.cc:101]
+
+09/20/25 08:47:56.837 INFO [LOG]PollySetParam ElapsedTime:1ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 08:47:56.837 INFO [POLLY]PollySessionBegin. polly_id:8112008 params:parta     [PollySessionBegin():/polly.cc:134]
+
+09/20/25 08:47:56.837 INFO [MODEL]AutoSwitchingModel. type:1     [polly::Model::AutoSwitchModel():/model.cc:179]
+
+09/20/25 08:47:56.837 INFO [MODEL]SwitchModel. type:1     [polly::Model::SwitchModel():/model.cc:155]
+
+09/20/25 08:47:56.837 INFO [MODEL]No need to switch the model.     [polly::Model::SwitchModel():/model.cc:158]
+
+09/20/25 08:47:56.837 INFO [MODEL]AutoSwitchingModel end. [err_code=0]     [polly::Model::AutoSwitchModel():/model.cc:194]
+
+09/20/25 08:47:56.838 INFO [POLLY_LOG]SetParam key:model value:     [polly::SharedParameters::SetParam():/shared-parameters.cc:53]
+
+09/20/25 08:47:56.838 INFO [UTIL]GetTime start.     [polly::GetTime():/util.cc:527]
+
+09/20/25 08:47:56.838 INFO [UTIL]GetTime end.     [polly::GetTime():/util.cc:531]
+
+09/20/25 08:47:56.838 INFO [STATE_MACHINE]Process req: 0 param:parta     [polly::StateMachine::Process():/state-machine.cc:117]
+
+09/20/25 08:47:56.838 INFO [STATE]StateStop     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 08:47:56.838 INFO [STATE]Go into StateBegining     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 08:47:56.838 INFO [STATE]StateBegining     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 08:47:56.838 INFO [POLLY_LOG]BeginSetType     [polly::BeginSetType():/types.cc:1267]
+
+09/20/25 08:47:56.838 INFO [POLLY_LOG]BeginSetType [err_code=0]      [polly::BeginSetType():/types.cc:1279]
+
+09/20/25 08:47:56.838 INFO [STATE_MACHINE]GetDataRes     [polly::StateMachine::GetDataRes():/state-machine.cc:159]
+
+09/20/25 08:47:56.838 INFO [DATA_RES]DataRes end.     [polly::DataRes::DataRes():/data-res.cc:22]
+
+09/20/25 08:47:56.838 INFO [STATE_MACHINE]GetDataRes [err_code=0]      [polly::StateMachine::GetDataRes():/state-machine.cc:171]
+
+09/20/25 08:47:56.838 INFO [STATE_MACHINE]GetJson     [polly::StateMachine::GetJson():/state-machine.cc:224]
+
+09/20/25 08:47:56.838 INFO [STATE_MACHINE]GetJson [err_code=0]      [polly::StateMachine::GetJson():/state-machine.cc:236]
+
+09/20/25 08:47:56.838 INFO [STATE]Go into StateWaitData     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 08:47:56.838 INFO [STATE_MACHINE]Process [err_code=0]     [polly::StateMachine::Process():/state-machine.cc:119]
+
+09/20/25 08:47:56.838 INFO [POLLY]PollySessionBegin end. [err_code=0]     [PollySessionBegin():/polly.cc:178]
+
+09/20/25 08:47:56.838 INFO [LOG]PollySessionBegin ElapsedTime:1ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 08:47:56.838 INFO [POLLY_LOG]SetParam key:md5 value:1     [polly::SharedParameters::SetParam():/shared-parameters.cc:53]
+
+09/20/25 08:47:56.838 INFO [LOG]PollySessionSetParam ElapsedTime:0ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 08:47:56.838 INFO [POLLY_LOG]SetParam key:score_factor value:1.2     [polly::SharedParameters::SetParam():/shared-parameters.cc:53]
+
+09/20/25 08:47:56.838 INFO [LOG]PollySessionSetParam ElapsedTime:0ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 08:47:56.839 INFO [STATE_MACHINE]Process req: 1 param:netfile     [polly::StateMachine::Process():/state-machine.cc:117]
+
+09/20/25 08:47:56.839 INFO [STATE]StateWaitData     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 08:47:56.839 INFO [STATE]Go into StateDataInNet     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 08:47:56.839 INFO [STATE]StateDataInNet     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 08:47:56.839 INFO [POLLY_LOG]DataInNetSetType     [polly::DataInNetSetType():/types.cc:1284]
+
+09/20/25 08:47:56.839 INFO [POLLY_LOG]DataInNetSetType [err_code=0]      [polly::DataInNetSetType():/types.cc:1289]
+
+09/20/25 08:47:56.839 INFO [STATE_MACHINE]GetNetRecognizer     [polly::StateMachine::GetNetRecognizer():/state-machine.cc:138]
+
+09/20/25 08:47:56.839 INFO [POLLY_LOG]SetParam key:vad value:0     [polly::SharedParameters::SetParam():/shared-parameters.cc:53]
+
+09/20/25 08:47:56.839 INFO [POLLY_LOG]SetParam key:vad-type value:parta     [polly::SharedParameters::SetParam():/shared-parameters.cc:53]
+
+09/20/25 08:47:56.839 INFO [RECOGNIZER]Recognizer::Recognizer     [polly::Recognizer::Recognizer():/recognizer.cc:10]
+
+09/20/25 08:47:56.839 INFO [RECOGNIZER]DiyRecognizer::DiyRecognizer.     [polly::DiyRecognizer::DiyRecognizer():/diy-recognizer.cc:17]
+
+09/20/25 08:47:56.839 INFO [STATE_MACHINE]GetNetRecognizer [err_code=0]      [polly::StateMachine::GetNetRecognizer():/state-machine.cc:154]
+
+09/20/25 08:47:56.839 INFO [DATA_NET_INFO]DataNetInfo end.     [polly::DataNetInfo::DataNetInfo():/data-net-info.cc:197]
+
+09/20/25 08:47:56.839 INFO [DATA_NET_INFO]ReadNet params[netfile]      [polly::DataNetInfo::ReadNetInfo():/data-net-info.cc:295]
+
+09/20/25 08:47:56.839 INFO [DATA_NET_INFO]__ReadNetContent params[netfile]      [polly::DataNetInfo::__ReadNetContent():/data-net-info.cc:317]
+
+09/20/25 08:47:56.839 INFO [VOAS]LoadNet params[netfile]      [polly::Voas::LoadNet():/voas.cc:1212]
+
+09/20/25 08:47:56.839 INFO [VOAS]netfile[C:\up366ExamCache\books/AA3FD46D4D9C794AB43D998DB8E26479/AA3FD46D4D9C794AB43D998DB8E26479/../v1/pc/assets/net/test.net]      [polly::Voas::LoadNet():/voas.cc:1215]
+
+09/20/25 08:47:56.839 INFO [VOAS]LoadNetByFile     [polly::Voas::LoadNetByFile():/voas.cc:1174]
+
+09/20/25 08:47:56.839 INFO [VOAS]LoadNetByBinaryFile     [polly::Voas::LoadNetByBinaryFile():/voas.cc:1062]
+
+09/20/25 08:47:56.840 INFO [VOAS]Text(utf-8)[How do you do? How do you do?]     [polly::Voas::ToUtf8():/voas.cc:368]
+
+09/20/25 08:47:56.840 INFO [VOAS]LoadNetByBinaryFile [err_code=0]     [polly::Voas::LoadNetByBinaryFile():/voas.cc:1077]
+
+09/20/25 08:47:56.840 INFO [VOAS]LoadNetByFile [err_code=0]     [polly::Voas::LoadNetByFile():/voas.cc:1179]
+
+09/20/25 08:47:56.840 INFO [VOAS]LoadNet [err_code=0]     [polly::Voas::LoadNet():/voas.cc:1223]
+
+09/20/25 08:47:56.840 INFO [DATA_NET_INFO]Start to get confuse pron info     [polly::DataNetInfo::GetConfuseInfo():/data-net-info.cc:468]
+
+09/20/25 08:47:56.840 INFO [DATA_NET_INFO]0 words has confuse words     [polly::DataNetInfo::GetConfuseInfo():/data-net-info.cc:525]
+
+09/20/25 08:47:56.840 INFO [DATA_NET_INFO]ReadNet [err_code=0]      [polly::DataNetInfo::ReadNetInfo():/data-net-info.cc:312]
+
+09/20/25 08:47:56.840 INFO [STATE]Go into StateWaitData     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 08:47:56.840 INFO [STATE_MACHINE]Process [err_code=0]     [polly::StateMachine::Process():/state-machine.cc:119]
+
+09/20/25 08:47:56.840 INFO [LOG]PollySessionDataIn ElapsedTime:1ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 08:47:56.840 INFO [STATE_MACHINE]Process req: 4 param:wavfile     [polly::StateMachine::Process():/state-machine.cc:117]
+
+09/20/25 08:47:56.840 INFO [STATE]StateWaitData     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 08:47:56.840 INFO [STATE]Go into StateWaitWav     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 08:47:56.840 INFO [STATE]StateWaitWav     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 08:47:56.840 INFO [STATE]Go into StateDecoding     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 08:47:56.840 INFO [STATE]StateDecoding     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 08:47:56.841 INFO [RECOGNIZER]Recognizer::StreamDecode start.     [polly::Recognizer::StreamDecode():/recognizer.cc:18]
+
+09/20/25 08:47:56.841 INFO [RECOGNIZER]DiyRecognizer::BuildWfst.start.     [polly::DiyRecognizer::BuildWfst():/diy-recognizer.cc:25]
+
+09/20/25 08:47:56.841 INFO [WFST_BUILDER]WfstBuilder::WfstBuilder     [polly::WfstBuilder::WfstBuilder():/wfst-builder.cc:22]
+
+09/20/25 08:47:56.841 INFO [WFST_BUILDER]ReadAloudWfstBuilder:ReadAloudWfstBuilder     [polly::ReadAloudWfstBuilder::ReadAloudWfstBuilder():/wfst-builder.cc:260]
+
+09/20/25 08:47:56.841 INFO [WFST_BUILDER]ReadAloudWfstBuilder:Build     [polly::ReadAloudWfstBuilder::Build():/wfst-builder.cc:268]
+
+09/20/25 08:47:56.843 INFO [WFST_BUILDER]the file is not tochastic!     [polly::WfstStochastic():/wfst-builder.cc:74]
+
+09/20/25 08:47:56.844 INFO [WFST_BUILDER]the file is not tochastic!     [polly::WfstStochastic():/wfst-builder.cc:74]
+
+09/20/25 08:47:56.898 INFO [WFST_BUILDER]the file is not tochastic!     [polly::WfstStochastic():/wfst-builder.cc:74]
+
+09/20/25 08:47:56.899 INFO [WFST_BUILDER]ReadAloudWfstBuilder:Build end.     [polly::ReadAloudWfstBuilder::Build():/wfst-builder.cc:334]
+
+09/20/25 08:47:56.899 INFO [WFST_BUILDER]ReadAloudWfstBuilder:~ReadAloudWfstBuilder     [polly::ReadAloudWfstBuilder::~ReadAloudWfstBuilder():/wfst-builder.cc:264]
+
+09/20/25 08:47:56.899 INFO [WFST_BUILDER]WfstBuilder::~WfstBuilder     [polly::WfstBuilder::~WfstBuilder():/wfst-builder.cc:26]
+
+09/20/25 08:47:56.899 INFO [POLLY_LOG]DiyRecognizer::BuildWfst end. [err_code=0]     [polly::DiyRecognizer::BuildWfst():/diy-recognizer.cc:64]
+
+09/20/25 08:47:56.899 INFO [POLLY_LOG]DiyRecognizer::CreateDecoder start.     [polly::DiyRecognizer::CreateDecoder():/diy-recognizer.cc:69]
+
+09/20/25 08:47:56.899 INFO [DECODER]Decoder     [polly::Decoder::Decoder():/decoder.cc:37]
+
+09/20/25 08:47:56.899 INFO [DECODER]VadAcInit     [polly::Decoder::VadAcInit():/decoder.cc:327]
+
+09/20/25 08:47:56.900 WARNING Error, no surviving tokens: frame is -1     [kaldi::LatticeFasterOnlineDecoder::ProcessNonemitting():/lattice-faster-online-decoder.cc:999]
+
+09/20/25 08:47:56.900 INFO [DECODER]Decoder end!     [polly::Decoder::Decoder():/decoder.cc:86]
+
+09/20/25 08:47:56.900 INFO [POLLY_LOG]DiyRecognizer::CreateDecoder end.     [polly::DiyRecognizer::CreateDecoder():/diy-recognizer.cc:77]
+
+09/20/25 08:47:56.900 INFO [DECODER]SpeechIn params[wavfile] data_len[0]      [polly::Decoder::StreamDecode():/decoder.cc:118]
+
+09/20/25 08:47:56.900 INFO [POLLY_LOG]Parse: C:\up366ExamCache\users\ADB1A4B893114E42021258684426DD0C\26166931\record\\0-testRecord.wav     [polly::Riff::ParseWave():/riff.cc:8]
+
+09/20/25 08:47:56.900 INFO [POLLY_LOG]Parse end!     [polly::Riff::ParseWave():/riff.cc:104]
+
+09/20/25 08:47:57.193 INFO [DECODER]SpeechIn Success.     [polly::Decoder::StreamDecode():/decoder.cc:161]
+
+09/20/25 08:47:57.193 INFO [RECOGNIZER]Recognizer::StreamDecode end. [err_code=0]     [polly::Recognizer::StreamDecode():/recognizer.cc:32]
+
+09/20/25 08:47:57.193 INFO [STATE]Go into StateWaitWav     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 08:47:57.193 INFO [STATE_MACHINE]Process [err_code=0]     [polly::StateMachine::Process():/state-machine.cc:119]
+
+09/20/25 08:47:57.193 INFO [LOG]PollySessionSpeechIn ElapsedTime:353ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 08:47:57.194 INFO [STATE_MACHINE]Process req: 6 param:up366     [polly::StateMachine::Process():/state-machine.cc:117]
+
+09/20/25 08:47:57.194 INFO [STATE]StateWaitWav     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 08:47:57.194 INFO [STATE]Go into StateFinishDecode     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 08:47:57.194 INFO [STATE]StateFinishDecode     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 08:47:57.194 INFO [STATE_MACHINE]GetJson     [polly::StateMachine::GetJson():/state-machine.cc:224]
+
+09/20/25 08:47:57.194 INFO [STATE_MACHINE]GetJson [err_code=0]      [polly::StateMachine::GetJson():/state-machine.cc:236]
+
+09/20/25 08:47:57.194 INFO [RECOGNIZER]Recognizer::CompleteDecode start.     [polly::Recognizer::CompleteDecode():/recognizer.cc:37]
+
+09/20/25 08:47:57.194 INFO [DECODER]CompleteDecode     [polly::Decoder::CompleteDecode():/decoder.cc:183]
+
+09/20/25 08:47:57.194 INFO [DECODER]ComputeFinalMd5     [polly::Decoder::ComputeFinalMd5():/decoder.cc:475]
+
+09/20/25 08:47:57.226 INFO [DECODER]DecodePostProcessingA     [polly::Decoder::DecodePostProcessingA():/decoder.cc:376]
+
+09/20/25 08:47:57.226 INFO [DECODER]DecodePostProcessingA [err_code=0]      [polly::Decoder::DecodePostProcessingA():/decoder.cc:392]
+
+09/20/25 08:47:57.226 INFO [DECODER]CompleteDecode [err_code=0]      [polly::Decoder::CompleteDecode():/decoder.cc:274]
+
+09/20/25 08:47:57.226 INFO [RECOGNIZER]Recognizer::CompleteDecode [err_code=0]     [polly::Recognizer::CompleteDecode():/recognizer.cc:43]
+
+09/20/25 08:47:57.226 INFO [POLLY_LOG]DiyRecognizer::SetRecognition recognition.size(): 4     [polly::DiyRecognizer::SetRecognition():/diy-recognizer.cc:143]
+
+09/20/25 08:47:57.226 INFO [STATE]Go into StateDecoded     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 08:47:57.227 INFO [STATE]StateDecoded     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 08:47:57.227 INFO [STATE]Go into StateScoring     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 08:47:57.227 INFO [STATE]StateScoring     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 08:47:57.227 INFO [STATE_MACHINE]GetJson     [polly::StateMachine::GetJson():/state-machine.cc:224]
+
+09/20/25 08:47:57.227 INFO [STATE_MACHINE]GetJson [err_code=0]      [polly::StateMachine::GetJson():/state-machine.cc:236]
+
+09/20/25 08:47:57.227 INFO [STATE_MACHINE]GetScorer     [polly::StateMachine::GetScorer():/state-machine.cc:241]
+
+09/20/25 08:47:57.227 INFO [STATE_MACHINE]QuestionType : Sentence     [polly::StateMachine::GetScorer():/state-machine.cc:243]
+
+09/20/25 08:47:57.227 INFO [POLLY_LOG]Scorer     [polly::Scorer::Scorer():/scorer.cc:8]
+
+09/20/25 08:47:57.228 INFO [PA_SCORE_INTEG]PaScoreIntegration     [polly::PaScoreIntegration::PaScoreIntegration():/pa-score-integration.cc:20]
+
+09/20/25 08:47:57.228 INFO [SCORER]PaSentenceScorer     [polly::PaSentenceScorer::PaSentenceScorer():/pa-sentence-scorer.cc:16]
+
+09/20/25 08:47:57.228 INFO [STATE_MACHINE]GetScorer [err_code=0]      [polly::StateMachine::GetScorer():/state-machine.cc:379]
+
+09/20/25 08:47:57.229 INFO [POLLY_LOG]ReadJsonFile     [polly::ReadJsonFile():/json.cc:136]
+
+09/20/25 08:47:57.229 INFO [POLLY_LOG]model2/score/readaloud/score-basic-feature.json:FILE OK     [polly::ReadPollyFile():/util.cc:337]
+
+09/20/25 08:47:57.229 INFO [POLLY_LOG]ReadJsonFile end!     [polly::ReadJsonFile():/json.cc:151]
+
+09/20/25 08:47:57.230 INFO [SCORER]word-gop-mean[2.8]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:529]
+
+09/20/25 08:47:57.230 INFO [SCORER]word-gop-var[0.8]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:530]
+
+09/20/25 08:47:57.230 INFO [SCORER]word-weight[0]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:531]
+
+09/20/25 08:47:57.230 INFO [SCORER]score-factor[1.2]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:532]
+
+09/20/25 08:47:57.230 INFO [SCORER]svm-fluency[model2/score/readaloud/svm-fluency.model]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:533]
+
+09/20/25 08:47:57.230 INFO [SCORER]svm_accuracy_first[model2/score/readaloud/svm_accuracy_strict.model]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:534]
+
+09/20/25 08:47:57.230 INFO [SCORER]svm_accuracy_sencond[model2/score/readaloud/svm_accuracy_normal.model]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:535]
+
+09/20/25 08:47:57.230 INFO [SCORER]svm_accuracy_third[model2/score/readaloud/svm_accuracy_lenient.model]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:536]
+
+09/20/25 08:47:57.230 INFO [SCORER]score-basic-feature[model2/score/readaloud/score-basic-feature.json]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:537]
+
+09/20/25 08:47:57.230 INFO [STATE]Error : StateScoring path_recognizer failed.     [polly::StateScoring::Process():/state.cc:1225]
+
+09/20/25 08:47:57.230 INFO [STATE]Error : StateScoring asr_recognizer failed.     [polly::StateScoring::Process():/state.cc:1231]
+
+09/20/25 08:47:57.230 INFO [SCORER]Multi Pass Scoring     [polly::PaSentenceScorer::Scoring():/pa-sentence-scorer.cc:566]
+
+09/20/25 08:47:57.230 INFO [DATA_UTIL]ProcessedDecoderData begin.     [polly::ProcessedDecoderData():/data-util.cc:16]
+
+09/20/25 08:47:57.230 INFO [DATA_UTIL]temp_tag_processed_decoder_data.iVec2_phone_split.size = 10     [polly::ProcessedDecoderData():/data-util.cc:37]
+
+09/20/25 08:47:57.230 INFO [DATA_UTIL]word_ids.size = 4, temp_tag_processed_decoder_data.iVec2_word_split.size = 4 DecoderData.recognition.size(): 4     [polly::ProcessedDecoderData():/data-util.cc:38]
+
+09/20/25 08:47:57.231 INFO [DATA_UTIL]temp_tag_processed_decoder_data.iVec_each_sentence_wordnum.size = 1     [polly::ProcessedDecoderData():/data-util.cc:140]
+
+09/20/25 08:47:57.231 INFO [DATA_UTIL]ProcessedDecoderData end.     [polly::ProcessedDecoderData():/data-util.cc:143]
+
+09/20/25 08:47:57.231 INFO [DATA_UTIL]ProcessedDecoderData begin.     [polly::ProcessedDecoderData():/data-util.cc:16]
+
+09/20/25 08:47:57.231 INFO [DATA_UTIL]temp_tag_processed_decoder_data.iVec2_phone_split.size = 0     [polly::ProcessedDecoderData():/data-util.cc:37]
+
+09/20/25 08:47:57.231 INFO [DATA_UTIL]word_ids.size = 0, temp_tag_processed_decoder_data.iVec2_word_split.size = 0 DecoderData.recognition.size(): 0     [polly::ProcessedDecoderData():/data-util.cc:38]
+
+09/20/25 08:47:57.231 INFO [DATA_UTIL]temp_tag_processed_decoder_data.iVec_each_sentence_wordnum.size = 0     [polly::ProcessedDecoderData():/data-util.cc:140]
+
+09/20/25 08:47:57.231 INFO [DATA_UTIL]ProcessedDecoderData end.     [polly::ProcessedDecoderData():/data-util.cc:143]
+
+09/20/25 08:47:57.231 INFO [SCORER]PaSentenceScorer::SetJsonValue [err_code=0]     [polly::PaSentenceScorer::__SetData():/pa-sentence-scorer.cc:560]
+
+09/20/25 08:47:57.232 INFO [SCORER]Scoring     [polly::PaScoreIntegration::OnePassScoring():/pa-score-integration.cc:80]
+
+09/20/25 08:47:57.232 INFO [PA_SCORE_INTEG][DoPreprocess] begin.     [polly::PaScoreIntegration::DoPreprocess():/pa-score-integration.cc:177]
+
+09/20/25 08:47:57.232 INFO [PA_SCORE_INTEG]__BasePreprocess begin.     [polly::PaScoreIntegration::__BasePreprocess():/pa-score-integration.cc:335]
+
+09/20/25 08:47:57.232 INFO [PA_SCORE_INTEG]__BasePreprocess [err_code=0]     [polly::PaScoreIntegration::__BasePreprocess():/pa-score-integration.cc:486]
+
+09/20/25 08:47:57.232 INFO [PA_SCORE_INTEG]__BasePreprocess end.     [polly::PaScoreIntegration::__BasePreprocess():/pa-score-integration.cc:487]
+
+09/20/25 08:47:57.232 INFO [PA_SCORE_INTEG]JudgmnetRepeated begin.     [polly::PaScoreIntegration::__JudgmentRepeated():/pa-score-integration.cc:494]
+
+09/20/25 08:47:57.232 INFO [PA_SCORE_INTEG]JudgmnetRepeated end!     [polly::PaScoreIntegration::__JudgmentRepeated():/pa-score-integration.cc:544]
+
+09/20/25 08:47:57.232 INFO [PA_SCORE_INTEG]__MisPronDet begin!     [polly::PaScoreIntegration::__MisPronDet():/pa-score-integration.cc:657]
+
+09/20/25 08:47:57.232 INFO [PA_SCORE_INTEG]__DealOverShortRec begin!     [polly::PaScoreIntegration::__DealOverShortRec():/pa-score-integration.cc:549]
+
+09/20/25 08:47:57.232 INFO [PA_SCORE_INTEG]__DealOverShortRec end!     [polly::PaScoreIntegration::__DealOverShortRec():/pa-score-integration.cc:652]
+
+09/20/25 08:47:57.232 INFO [PA_SCORE_INTEG]__MisPronDet end!     [polly::PaScoreIntegration::__MisPronDet():/pa-score-integration.cc:887]
+
+09/20/25 08:47:57.232 INFO [PA_SCORE_INTEG]__DecodeSilInfo begin!     [polly::PaScoreIntegration::__DecodeSilInfo():/pa-score-integration.cc:893]
+
+09/20/25 08:47:57.232 INFO [PA_SCORE_INTEG]__DecodeSilInfo end!     [polly::PaScoreIntegration::__DecodeSilInfo():/pa-score-integration.cc:945]
+
+09/20/25 08:47:57.232 INFO [PA_SCORE_INTEG][DoPreprocess] end.     [polly::PaScoreIntegration::DoPreprocess():/pa-score-integration.cc:215]
+
+09/20/25 08:47:57.232 INFO [PA_SCORE_INTEG]ComputePhoneInfo begin.     [polly::PaScoreIntegration::ComputePhoneInfo():/pa-score-integration.cc:1165]
+
+09/20/25 08:47:57.232 INFO [PA_SCORE_INTEG]__PhoneScoreInfo begin.     [polly::PaScoreIntegration::__PhoneScoreInfo():/pa-score-integration.cc:951]
+
+09/20/25 08:47:57.232 INFO [PA_SCORE_INTEG]__PhoneScoreInfo end.     [polly::PaScoreIntegration::__PhoneScoreInfo():/pa-score-integration.cc:1001]
+
+09/20/25 08:47:57.232 INFO [PA_SCORE_INTEG]__PhoneHundredScore begin.     [polly::PaScoreIntegration::__PhoneHundredScore():/pa-score-integration.cc:1007]
+
+09/20/25 08:47:57.232 INFO [PA_SCORE_INTEG]__PhoneHundredScore end.     [polly::PaScoreIntegration::__PhoneHundredScore():/pa-score-integration.cc:1063]
+
+09/20/25 08:47:57.232 INFO [PA_SCORE_INTEG]__PhoneIpaInfo begin.     [polly::PaScoreIntegration::__PhoneIpaInfo():/pa-score-integration.cc:1069]
+
+09/20/25 08:47:57.232 INFO [PA_SCORE_INTEG]__PhoneIpaInfo end.     [polly::PaScoreIntegration::__PhoneIpaInfo():/pa-score-integration.cc:1159]
+
+09/20/25 08:47:57.232 INFO [PA_SCORE_INTEG]ComputePhoneInfo end.     [polly::PaScoreIntegration::ComputePhoneInfo():/pa-score-integration.cc:1182]
+
+09/20/25 08:47:57.232 INFO [PA_SCORE_INTEG]ComputeWordInfo begin.     [polly::PaScoreIntegration::ComputeWordInfo():/pa-score-integration.cc:1188]
+
+09/20/25 08:47:57.232 INFO [PA_SCORE_INTEG]ComputeWordInfo end.     [polly::PaScoreIntegration::ComputeWordInfo():/pa-score-integration.cc:1273]
+
+09/20/25 08:47:57.232 INFO [PA_SCORE_INTEG]ComputeSentenceScore start.     [polly::PaScoreIntegration::ComputeSentenceScore():/pa-score-integration.cc:222]
+
+09/20/25 08:47:57.232 INFO [PA_SCORE_INTEG]__ExtractSentenceFeature begin.     [polly::PaScoreIntegration::__ExtractSentenceFeature():/pa-score-integration.cc:2345]
+
+09/20/25 08:47:57.233 INFO [PA_SCORE_INTEG]__Feature_Sentence_Rejection begin.     [polly::PaScoreIntegration::__Feature_Sentence_Rejection():/pa-score-integration.cc:1279]
+
+09/20/25 08:47:57.233 INFO [PA_SCORE_INTEG]__Feature_Sentence_Rejection end.     [polly::PaScoreIntegration::__Feature_Sentence_Rejection():/pa-score-integration.cc:1301]
+
+09/20/25 08:47:57.233 INFO [PA_SCORE_INTEG]__Feature_Sentence_Weight begin.     [polly::PaScoreIntegration::__Feature_Sentence_Weight():/pa-score-integration.cc:1313]
+
+09/20/25 08:47:57.233 INFO [PA_SCORE_INTEG]__Feature_Sentence_Weight end.     [polly::PaScoreIntegration::__Feature_Sentence_Weight():/pa-score-integration.cc:1348]
+
+09/20/25 08:47:57.233 INFO [PA_SCORE_INTEG]__Feature_Sentence_Speed begin.     [polly::PaScoreIntegration::__Feature_Sentence_Speed():/pa-score-integration.cc:1419]
+
+09/20/25 08:47:57.233 WARNING [PA_SCORE_INTEG]There is no punctuation_index, The default value is used!!!     [polly::PaScoreIntegration::__Feature_Sentence_Speed():/pa-score-integration.cc:1456]
+
+09/20/25 08:47:57.233 INFO [PA_SCORE_INTEG]__Feature_Sentence_Speed end.     [polly::PaScoreIntegration::__Feature_Sentence_Speed():/pa-score-integration.cc:1583]
+
+09/20/25 08:47:57.233 INFO [PA_SCORE_INTEG]__Feature_Sentence_Duration begin.     [polly::PaScoreIntegration::__Feature_Sentence_Duration():/pa-score-integration.cc:1589]
+
+09/20/25 08:47:57.233 INFO [PA_SCORE_INTEG]__Feature_Sentence_Duration end.     [polly::PaScoreIntegration::__Feature_Sentence_Duration():/pa-score-integration.cc:1607]
+
+09/20/25 08:47:57.233 INFO [PA_SCORE_INTEG]__Feature_Sentence_Accuracy begin.     [polly::PaScoreIntegration::__Feature_Sentence_Accuracy():/pa-score-integration.cc:1613]
+
+09/20/25 08:47:57.233 INFO [LIBSVM]svm_load_model_xor begin.     [svm_load_model_xor():/libsvm.cc:629]
+
+09/20/25 08:47:57.246 INFO [POLLY_LOG]model2/score/readaloud/svm_accuracy_normal.model:FILE OK     [polly::ReadPollyFile():/util.cc:337]
+
+09/20/25 08:47:57.407 INFO [LIBSVM]svm_load_model_xor end.     [svm_load_model_xor():/libsvm.cc:858]
+
+09/20/25 08:47:57.409 INFO [PA_SCORE_INTEG]__Feature_Sentence_Accuracy end.     [polly::PaScoreIntegration::__Feature_Sentence_Accuracy():/pa-score-integration.cc:2106]
+
+09/20/25 08:47:57.409 INFO [PA_SCORE_INTEG]__Feature_Sentence_Fluency begin.     [polly::PaScoreIntegration::__Feature_Sentence_Fluency():/pa-score-integration.cc:2293]
+
+09/20/25 08:47:57.409 INFO [PA_SCORE_INTEG]__Default_Feature_Sentence_Fluency begin.     [polly::PaScoreIntegration::__Default_Feature_Sentence_Fluency():/pa-score-integration.cc:2122]
+
+09/20/25 08:47:57.409 WARNING [PA_SCORE_INTEG]the sentence index:0has no punctuation_index, The default value is used!!!     [polly::PaScoreIntegration::__Default_Feature_Sentence_Fluency():/pa-score-integration.cc:2139]
+
+09/20/25 08:47:57.409 INFO [LIBSVM]svm_load_model_xor begin.     [svm_load_model_xor():/libsvm.cc:629]
+
+09/20/25 08:47:57.411 INFO [POLLY_LOG]model2/score/readaloud/svm-fluency.model:FILE OK     [polly::ReadPollyFile():/util.cc:337]
+
+09/20/25 08:47:57.422 INFO [LIBSVM]svm_load_model_xor end.     [svm_load_model_xor():/libsvm.cc:858]
+
+09/20/25 08:47:57.422 INFO [PA_SCORE_INTEG]__Default_Feature_Sentence_Fluency end.     [polly::PaScoreIntegration::__Default_Feature_Sentence_Fluency():/pa-score-integration.cc:2287]
+
+09/20/25 08:47:57.422 INFO [PA_SCORE_INTEG]__Feature_Sentence_Fluency end.     [polly::PaScoreIntegration::__Feature_Sentence_Fluency():/pa-score-integration.cc:2299]
+
+09/20/25 08:47:57.422 INFO [PA_SCORE_INTEG]__Feature_Sentence_Completion begin.     [polly::PaScoreIntegration::__Feature_Sentence_Completion():/pa-score-integration.cc:2305]
+
+09/20/25 08:47:57.422 INFO [PA_SCORE_INTEG]__Feature_Sentence_Completion end.     [polly::PaScoreIntegration::__Feature_Sentence_Completion():/pa-score-integration.cc:2339]
+
+09/20/25 08:47:57.422 INFO [PA_SCORE_INTEG]__ExtractSentenceFeature end.     [polly::PaScoreIntegration::__ExtractSentenceFeature():/pa-score-integration.cc:2389]
+
+09/20/25 08:47:57.422 INFO [PA_SCORE_INTEG]ComputeSentenceScore end.     [polly::PaScoreIntegration::ComputeSentenceScore():/pa-score-integration.cc:277]
+
+09/20/25 08:47:57.422 INFO [PA_SCORE_INTEG]ComputeParagraphScore start.     [polly::PaScoreIntegration::ComputeParagraphScore():/pa-score-integration.cc:284]
+
+09/20/25 08:47:57.422 INFO [PA_SCORE_INTEG]__ExtractParagraphFeature begin.     [polly::PaScoreIntegration::__ExtractParagraphFeature():/pa-score-integration.cc:2395]
+
+09/20/25 08:47:57.422 INFO [PA_SCORE_INTEG]__ExtractParagraphFeature end.     [polly::PaScoreIntegration::__ExtractParagraphFeature():/pa-score-integration.cc:2464]
+
+09/20/25 08:47:57.422 INFO [PA_SCORE_INTEG]ComputeParagraphScore end.     [polly::PaScoreIntegration::ComputeParagraphScore():/pa-score-integration.cc:317]
+
+09/20/25 08:47:57.422 INFO [PA_SCORE_INTEG]GetResult end.     [polly::PaScoreIntegration::GetResult():/pa-score-integration.cc:322]
+
+09/20/25 08:47:57.422 INFO [PA_SCORE_INTEG]__SetOutData begin.     [polly::PaScoreIntegration::__SetOutData():/pa-score-integration.cc:2602]
+
+09/20/25 08:47:57.422 INFO [PA_DATA]SetSentsInfo begin.     [polly::SetSentsInfo():/pa-data.cc:160]
+
+09/20/25 08:47:57.422 INFO [PA_DATA]SetWordsInfo begin.     [polly::SetWordsInfo():/pa-data.cc:258]
+
+09/20/25 08:47:57.422 INFO [PA_DATA]SetPhonesInfo begin.     [polly::SetPhonesInfo():/pa-data.cc:336]
+
+09/20/25 08:47:57.422 INFO [PA_DATA]SetPhonesInfo end.     [polly::SetPhonesInfo():/pa-data.cc:412]
+
+09/20/25 08:47:57.423 INFO [PA_DATA]SetPhonesInfo begin.     [polly::SetPhonesInfo():/pa-data.cc:336]
+
+09/20/25 08:47:57.423 INFO [PA_DATA]SetPhonesInfo end.     [polly::SetPhonesInfo():/pa-data.cc:412]
+
+09/20/25 08:47:57.423 INFO [PA_DATA]SetPhonesInfo begin.     [polly::SetPhonesInfo():/pa-data.cc:336]
+
+09/20/25 08:47:57.423 INFO [PA_DATA]SetPhonesInfo end.     [polly::SetPhonesInfo():/pa-data.cc:412]
+
+09/20/25 08:47:57.423 INFO [PA_DATA]SetPhonesInfo begin.     [polly::SetPhonesInfo():/pa-data.cc:336]
+
+09/20/25 08:47:57.423 INFO [PA_DATA]SetPhonesInfo end.     [polly::SetPhonesInfo():/pa-data.cc:412]
+
+09/20/25 08:47:57.423 INFO [PA_DATA]SetPhonesInfo begin.     [polly::SetPhonesInfo():/pa-data.cc:336]
+
+09/20/25 08:47:57.423 INFO [PA_DATA]SetPhonesInfo end.     [polly::SetPhonesInfo():/pa-data.cc:412]
+
+09/20/25 08:47:57.423 INFO [PA_DATA]SetPhonesInfo begin.     [polly::SetPhonesInfo():/pa-data.cc:336]
+
+09/20/25 08:47:57.423 INFO [PA_DATA]SetPhonesInfo end.     [polly::SetPhonesInfo():/pa-data.cc:412]
+
+09/20/25 08:47:57.423 INFO [PA_DATA]SetPhonesInfo begin.     [polly::SetPhonesInfo():/pa-data.cc:336]
+
+09/20/25 08:47:57.423 INFO [PA_DATA]SetPhonesInfo end.     [polly::SetPhonesInfo():/pa-data.cc:412]
+
+09/20/25 08:47:57.423 INFO [PA_DATA]SetPhonesInfo begin.     [polly::SetPhonesInfo():/pa-data.cc:336]
+
+09/20/25 08:47:57.423 INFO [PA_DATA]SetPhonesInfo end.     [polly::SetPhonesInfo():/pa-data.cc:412]
+
+09/20/25 08:47:57.423 INFO [PA_DATA]SetWordsInfo end.     [polly::SetWordsInfo():/pa-data.cc:331]
+
+09/20/25 08:47:57.423 INFO [PA_DATA]SetMisInfo begin.     [polly::SetMisInfo():/pa-data.cc:715]
+
+09/20/25 08:47:57.423 WARNING [PA_DATA]There is no punctuation_index, The default value is used!!!     [polly::SetMisInfo():/pa-data.cc:871]
+
+09/20/25 08:47:57.423 WARNING [PA_DATA]There is no punctuation_index, The default value is used!!!     [polly::SetMisInfo():/pa-data.cc:871]
+
+09/20/25 08:47:57.423 WARNING [PA_DATA]There is no punctuation_index, The default value is used!!!     [polly::SetMisInfo():/pa-data.cc:871]
+
+09/20/25 08:47:57.423 WARNING [PA_DATA]There is no punctuation_index, The default value is used!!!     [polly::SetMisInfo():/pa-data.cc:871]
+
+09/20/25 08:47:57.423 WARNING [PA_DATA]There is no punctuation_index, The default value is used!!!     [polly::SetMisInfo():/pa-data.cc:871]
+
+09/20/25 08:47:57.423 WARNING [PA_DATA]There is no punctuation_index, The default value is used!!!     [polly::SetMisInfo():/pa-data.cc:871]
+
+09/20/25 08:47:57.423 WARNING [PA_DATA]There is no punctuation_index, The default value is used!!!     [polly::SetMisInfo():/pa-data.cc:871]
+
+09/20/25 08:47:57.423 WARNING [PA_DATA]There is no punctuation_index, The default value is used!!!     [polly::SetMisInfo():/pa-data.cc:871]
+
+09/20/25 08:47:57.423 INFO [PA_DATA]SetMisInfo end.     [polly::SetMisInfo():/pa-data.cc:904]
+
+09/20/25 08:47:57.424 INFO [PA_DATA]SetSentsInfo end.     [polly::SetSentsInfo():/pa-data.cc:245]
+
+09/20/25 08:47:57.424 INFO [PA_SCORE_INTEG]__SetOutData end.     [polly::PaScoreIntegration::__SetOutData():/pa-score-integration.cc:2701]
+
+09/20/25 08:47:57.424 INFO [PA_SCORE_INTEG]GetResult end.     [polly::PaScoreIntegration::GetResult():/pa-score-integration.cc:328]
+
+09/20/25 08:47:57.424 INFO [PA_SCORE_INTEG][GetBestPass] begin.     [polly::PaScoreIntegration::GetBestPass():/pa-score-integration.cc:144]
+
+09/20/25 08:47:57.424 INFO [PA_SCORE_INTEG]there is only one pass.     [polly::PaScoreIntegration::GetBestPass():/pa-score-integration.cc:146]
+
+09/20/25 08:47:57.424 INFO [SCORER]Multi Pass Scoring end !!     [polly::PaSentenceScorer::Scoring():/pa-sentence-scorer.cc:606]
+
+09/20/25 08:47:57.424 INFO [STATE_MACHINE]GetJson     [polly::StateMachine::GetJson():/state-machine.cc:224]
+
+09/20/25 08:47:57.424 INFO [STATE_MACHINE]GetJson [err_code=0]      [polly::StateMachine::GetJson():/state-machine.cc:236]
+
+09/20/25 08:47:57.424 INFO [SCORER]GetJson     [polly::Scorer::GetJson():/scorer.cc:16]
+
+09/20/25 08:47:57.424 INFO [SCORER]GetBasicJson     [polly::PaSentenceScorer::GetBasicJson():/pa-sentence-scorer.cc:615]
+
+09/20/25 08:47:57.424 INFO [PA_DATA]StructToJson begin.     [polly::StructToJson():/pa-data.cc:935]
+
+09/20/25 08:47:57.424 INFO [PA_DATA]StructToJson end.     [polly::StructToJson():/pa-data.cc:1056]
+
+09/20/25 08:47:57.424 INFO [SCORER]GetBasicJson end!     [polly::PaSentenceScorer::GetBasicJson():/pa-sentence-scorer.cc:618]
+
+09/20/25 08:47:57.424 INFO [SCORER]GetJson error-code:0     [polly::Scorer::GetJson():/scorer.cc:29]
+
+09/20/25 08:47:57.424 INFO [SCORER]~PaSentenceScorer     [polly::PaSentenceScorer::~PaSentenceScorer():/pa-sentence-scorer.cc:26]
+
+09/20/25 08:47:57.424 INFO [PA_SCORE_INTEG]~PaScoreIntegration     [polly::PaScoreIntegration::~PaScoreIntegration():/pa-score-integration.cc:23]
+
+09/20/25 08:47:57.424 INFO [POLLY_LOG]~ScoreInteration     [polly::ScoreIntegration::~ScoreIntegration():/score-integration.cc:9]
+
+09/20/25 08:47:57.424 INFO [POLLY_LOG]~Scorer     [polly::Scorer::~Scorer():/scorer.cc:12]
+
+09/20/25 08:47:57.424 INFO [RECOGNIZER]DiyRecognizer::~DiyRecognizer.     [polly::DiyRecognizer::~DiyRecognizer():/diy-recognizer.cc:21]
+
+09/20/25 08:47:57.424 INFO [RECOGNIZER]Recognizer::~Recognizer     [polly::Recognizer::~Recognizer():/recognizer.cc:14]
+
+09/20/25 08:47:57.424 INFO [DECODER]~Decoder     [polly::Decoder::~Decoder():/decoder.cc:91]
+
+09/20/25 08:47:57.426 INFO [STATE]Go into StateScored     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 08:47:57.426 INFO [STATE]StateScored     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 08:47:57.426 INFO [STATE]Go into StateGetScore     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 08:47:57.426 INFO [STATE]StateGetScore     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 08:47:57.426 INFO [STATE_MACHINE]GetJson     [polly::StateMachine::GetJson():/state-machine.cc:224]
+
+09/20/25 08:47:57.426 INFO [STATE_MACHINE]GetJson [err_code=0]      [polly::StateMachine::GetJson():/state-machine.cc:236]
+
+09/20/25 08:47:57.426 INFO [POLLY_LOG]SetParam key:result value:{
+    "engine_type": "PART_A",
+    "version": "4.3.1",
+    "score_type": "Sentence",
+    "MD5": "53a33eb7096f36aaa71efc31ab968d32",
+    "score": 21.43,
+    "pronounce": 18.94,
+    "completion": 50.0,
+    "fluency": 85.02,
+    "selfcorrect": 0,
+    "rhythm": 50.0,
+    "speed": 0.0,
+    "audio_content": 0,
+    "repeated_content": 0,
+    "repeated_num": 1,
+    "repeated_choose_id": 0,
+    "score_level_type": 2,
+    "score_factor": 1.2,
+    "isReject": 0,
+    "abnormal": false,
+    "sil_num": 0,
+    "sil_len": 0,
+    "audio_quality": 1,
+    "exam_check": 0,
+    "exam_check_switch": 0,
+    "wav_duration": 5.05,
+    "volume": "normal",
+    "volume_size": -1.0,
+    "asr_recognition": "",
+    "net_recognition": "How do you do",
+    "sentences": [
+        {
+            "score": 21.43,
+            "isReject": 0,
+            "speed": 90.0,
+            "pronounce": 18.94,
+            "completion": 50.0,
+            "fluency": 85.02,
+            "selfcorrect": 0,
+            "sent_start": 0.56,
+            "sent_end": 1.74,
+            "sent_longsil_num": 0,
+            "text": "How do you do? How do you do?",
+            "words": [
+                {
+                    "content": "How",
+                    "score": 0.0,
+                    "pronounce": 0.0,
+                    "start": 0,
+                    "length": 3,
+                    "pho": []
+                },
+                {
+                    "content": "do",
+                    "score": 0.0,
+                    "pronounce": 0.0,
+                    "start": 4,
+                    "length": 2,
+                    "pho": []
+                },
+                {
+                    "content": "you",
+                    "score": 0.0,
+                    "pronounce": 0.0,
+                    "start": 7,
+                    "length": 3,
+                    "pho": []
+                },
+                {
+                    "content": "do",
+                    "score": 0.0,
+                    "pronounce": 0.0,
+                    "start": 11,
+                    "length": 2,
+                    "pho": []
+                },
+                {
+                    "content": "How",
+                    "score": 84.35,
+                    "pronounce": 84.35,
+                    "start": 15,
+                    "length": 3,
+                    "pho": [
+                        {
+                            "phone_ipa": "h",
+                            "phone_id": 536870927,
+                            "phone_score": 90.45,
+                            "phone_start": 19,
+                            "phone_end": 25
+                        },
+                        {
+                            "phone_ipa": "aʊ",
+                            "phone_id": 268435471,
+                            "phone_score": 78.25,
+                            "phone_start": 25,
+                            "phone_end": 31
+                        }
+                    ]
+                },
+                {
+                    "content": "do",
+                    "score": 92.59,
+                    "pronounce": 92.59,
+                    "start": 19,
+                    "length": 2,
+                    "pho": [
+                        {
+                            "phone_ipa": "d",
+                            "phone_id": 536870915,
+                            "phone_score": 92.71,
+                            "phone_start": 31,
+                            "phone_end": 35
+                        },
+                        {
+                            "phone_ipa": "uː",
+                            "phone_id": 268435465,
+                            "phone_score": 92.48,
+                            "phone_start": 35,
+                            "phone_end": 37
+                        }
+                    ]
+                },
+                {
+                    "content": "you",
+                    "score": 87.07,
+                    "pronounce": 87.07,
+                    "start": 22,
+                    "length": 3,
+                    "pho": [
+                        {
+                            "phone_ipa": "j",
+                            "phone_id": 536870938,
+                            "phone_score": 89.69,
+                            "phone_start": 37,
+                            "phone_end": 41
+                        },
+                        {
+                            "phone_ipa": "uː",
+                            "phone_id": 268435465,
+                            "phone_score": 84.45,
+                            "phone_start": 41,
+                            "phone_end": 42
+                        }
+                    ]
+                },
+                {
+                    "content": "do",
+                    "score": 86.31,
+                    "pronounce": 86.31,
+                    "start": 26,
+                    "length": 2,
+                    "pho": [
+                        {
+                            "phone_ipa": "d",
+                            "phone_id": 536870915,
+                            "phone_score": 94.02,
+                            "phone_start": 42,
+                            "phone_end": 46
+                        },
+                        {
+                            "phone_ipa": "uː",
+                            "phone_id": 268435465,
+                            "phone_score": 78.59,
+                            "phone_start": 46,
+                            "phone_end": 59
+                        }
+                    ]
+                }
+            ],
+            "readaloud_content": [
+                {
+                    "content": "How",
+                    "FA_result": "##",
+                    "error_type": "delete",
+                    "word_start": -1.0,
+                    "word_end": -1.0,
+                    "selfcorrect": 0
+                },
+                {
+                    "content": "do",
+                    "FA_result": "##",
+                    "error_type": "delete",
+                    "word_start": -1.0,
+                    "word_end": -1.0,
+                    "selfcorrect": 0
+                },
+                {
+                    "content": "you",
+                    "FA_result": "##",
+                    "error_type": "delete",
+                    "word_start": -1.0,
+                    "word_end": -1.0,
+                    "selfcorrect": 0
+                },
+                {
+                    "content": "do",
+                    "FA_result": "##",
+                    "error_type": "delete",
+                    "word_start": -1.0,
+                    "word_end": -1.0,
+                    "selfcorrect": 0
+                },
+                {
+                    "content": "How",
+                    "FA_result": "How",
+                    "error_type": "correct",
+                    "word_start": 0.56,
+                    "word_end": 0.89,
+                    "selfcorrect": 0
+                },
+                {
+                    "content": "do",
+                    "FA_result": "do",
+                    "error_type": "correct",
+                    "word_start": 0.93,
+                    "word_end": 1.08,
+                    "selfcorrect": 0
+                },
+                {
+                    "content": "you",
+                    "FA_result": "you",
+                    "error_type": "correct",
+                    "word_start": 1.11,
+                    "word_end": 1.23,
+                    "selfcorrect": 0
+                },
+                {
+                    "content": "do",
+                    "FA_result": "do",
+                    "error_type": "correct",
+                    "word_start": 1.25,
+                    "word_end": 1.74,
+                    "selfcorrect": 0
+                }
+            ]
+        }
+    ],
+    "decoding_type": "FA",
+    "take_time": 0.58,
+    "real_time_rate": 0.11,
+    "execution_time": "2025-09-20 08:47:56",
+    "wav_data_path": "UQzpcdXAzNjZFeGFtQ2FjaGVcdXNlcnNcQURCMUE0Qjg5MzExNEU0MjAyMTI1ODY4NDQyNkREMENcMjYxNjY5MzFccmVjb3JkXFwwLXRlc3RSZWNvcmQud2F2",
+    "wav_data_type": "FileData",
+    "net_data_path": [
+        "UQzpcdXAzNjZFeGFtQ2FjaGVcYm9va3MvQUEzRkQ0NkQ0RDlDNzk0QUI0M0Q5OThEQjhFMjY0NzkvQUEzRkQ0NkQ0RDlDNzk0QUI0M0Q5OThEQjhFMjY0NzkvLi4vdjEvcGMvYXNzZXRzL25ldC90ZXN0Lm5ldA=="
+    ],
+    "low_precision": 0
+}     [polly::SharedParameters::SetParam():/shared-parameters.cc:53]
+
+09/20/25 08:47:57.426 INFO [STATE]Go into StateScored     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 08:47:57.426 INFO [STATE_MACHINE]Process [err_code=0]     [polly::StateMachine::Process():/state-machine.cc:119]
+
+09/20/25 08:47:57.426 INFO [LOG]PollySessionGetResult ElapsedTime:232ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 08:47:57.427 INFO [STATE_MACHINE]Process req: 7 param:     [polly::StateMachine::Process():/state-machine.cc:117]
+
+09/20/25 08:47:57.427 INFO [STATE]StateScored     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 08:47:57.427 INFO [STATE]Go into StateEnd     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 08:47:57.427 INFO [STATE]StateEnd     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 08:47:57.427 INFO [DATA_RES]~DataRes     [polly::DataRes::~DataRes():/data-res.cc:26]
+
+09/20/25 08:47:57.427 INFO [DATA_NET_INFO]~DataNetInfo     [polly::DataNetInfo::~DataNetInfo():/data-net-info.cc:201]
+
+09/20/25 08:47:57.427 INFO [STATE]Go into StateStop     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 08:47:57.427 INFO [STATE_MACHINE]Process [err_code=0]     [polly::StateMachine::Process():/state-machine.cc:119]
+
+09/20/25 08:47:57.427 INFO [LOG]PollySessionEnd ElapsedTime:0ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 08:47:57.427 INFO [MODEL]~Model.     [polly::Model::~Model():/model.cc:31]
+
+09/20/25 08:47:57.431 INFO [LOG]PollyStop ElapsedTime:3ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 08:47:57.433 INFO [POLLY_LOG]~SharedParameters.     [polly::SharedParameters::~SharedParameters():/shared-parameters.cc:15]
+
+09/20/25 08:47:57.433 INFO [RESOURCE_MANAGER]~ResourceManager.     [polly::ResourceManager::~ResourceManager():/resource-manager.cc:38]
+
+09/20/25 08:47:57.441 INFO [CONFIGER]~Configer.     [polly::Configer::~Configer():/configer.cc:18]
+
+09/20/25 08:47:57.441 INFO [LOG]~Log.     [polly::Log::~Log():/log.cc:80]
+
+09/20/25 09:39:06.258 INFO [LOG]Open end. [err_code=0]      [polly::Log::Open():/log.cc:101]
+
+09/20/25 09:39:06.258 INFO [LOG]PollySetParam ElapsedTime:0ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 09:39:06.258 INFO [POLLY]PollySessionBegin. polly_id:8175976 params:parta     [PollySessionBegin():/polly.cc:134]
+
+09/20/25 09:39:06.258 INFO [MODEL]AutoSwitchingModel. type:1     [polly::Model::AutoSwitchModel():/model.cc:179]
+
+09/20/25 09:39:06.258 INFO [MODEL]SwitchModel. type:1     [polly::Model::SwitchModel():/model.cc:155]
+
+09/20/25 09:39:06.258 INFO [MODEL]No need to switch the model.     [polly::Model::SwitchModel():/model.cc:158]
+
+09/20/25 09:39:06.258 INFO [MODEL]AutoSwitchingModel end. [err_code=0]     [polly::Model::AutoSwitchModel():/model.cc:194]
+
+09/20/25 09:39:06.258 INFO [POLLY_LOG]SetParam key:model value:     [polly::SharedParameters::SetParam():/shared-parameters.cc:53]
+
+09/20/25 09:39:06.258 INFO [UTIL]GetTime start.     [polly::GetTime():/util.cc:527]
+
+09/20/25 09:39:06.258 INFO [UTIL]GetTime end.     [polly::GetTime():/util.cc:531]
+
+09/20/25 09:39:06.258 INFO [STATE_MACHINE]Process req: 0 param:parta     [polly::StateMachine::Process():/state-machine.cc:117]
+
+09/20/25 09:39:06.258 INFO [STATE]StateStop     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:06.258 INFO [STATE]Go into StateBegining     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:06.258 INFO [STATE]StateBegining     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:06.258 INFO [POLLY_LOG]BeginSetType     [polly::BeginSetType():/types.cc:1267]
+
+09/20/25 09:39:06.258 INFO [POLLY_LOG]BeginSetType [err_code=0]      [polly::BeginSetType():/types.cc:1279]
+
+09/20/25 09:39:06.258 INFO [STATE_MACHINE]GetDataRes     [polly::StateMachine::GetDataRes():/state-machine.cc:159]
+
+09/20/25 09:39:06.258 INFO [DATA_RES]DataRes end.     [polly::DataRes::DataRes():/data-res.cc:22]
+
+09/20/25 09:39:06.258 INFO [STATE_MACHINE]GetDataRes [err_code=0]      [polly::StateMachine::GetDataRes():/state-machine.cc:171]
+
+09/20/25 09:39:06.258 INFO [STATE_MACHINE]GetJson     [polly::StateMachine::GetJson():/state-machine.cc:224]
+
+09/20/25 09:39:06.258 INFO [STATE_MACHINE]GetJson [err_code=0]      [polly::StateMachine::GetJson():/state-machine.cc:236]
+
+09/20/25 09:39:06.258 INFO [STATE]Go into StateWaitData     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:06.258 INFO [STATE_MACHINE]Process [err_code=0]     [polly::StateMachine::Process():/state-machine.cc:119]
+
+09/20/25 09:39:06.258 INFO [POLLY]PollySessionBegin end. [err_code=0]     [PollySessionBegin():/polly.cc:178]
+
+09/20/25 09:39:06.258 INFO [LOG]PollySessionBegin ElapsedTime:0ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 09:39:06.258 INFO [POLLY_LOG]SetParam key:md5 value:1     [polly::SharedParameters::SetParam():/shared-parameters.cc:53]
+
+09/20/25 09:39:06.258 INFO [LOG]PollySessionSetParam ElapsedTime:0ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 09:39:06.258 INFO [POLLY_LOG]SetParam key:score_factor value:1.2     [polly::SharedParameters::SetParam():/shared-parameters.cc:53]
+
+09/20/25 09:39:06.258 INFO [LOG]PollySessionSetParam ElapsedTime:0ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 09:39:06.258 INFO [STATE_MACHINE]Process req: 1 param:netfile     [polly::StateMachine::Process():/state-machine.cc:117]
+
+09/20/25 09:39:06.259 INFO [STATE]StateWaitData     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:06.259 INFO [STATE]Go into StateDataInNet     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:06.259 INFO [STATE]StateDataInNet     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:06.259 INFO [POLLY_LOG]DataInNetSetType     [polly::DataInNetSetType():/types.cc:1284]
+
+09/20/25 09:39:06.259 INFO [POLLY_LOG]DataInNetSetType [err_code=0]      [polly::DataInNetSetType():/types.cc:1289]
+
+09/20/25 09:39:06.259 INFO [STATE_MACHINE]GetNetRecognizer     [polly::StateMachine::GetNetRecognizer():/state-machine.cc:138]
+
+09/20/25 09:39:06.259 INFO [POLLY_LOG]SetParam key:vad value:0     [polly::SharedParameters::SetParam():/shared-parameters.cc:53]
+
+09/20/25 09:39:06.259 INFO [POLLY_LOG]SetParam key:vad-type value:parta     [polly::SharedParameters::SetParam():/shared-parameters.cc:53]
+
+09/20/25 09:39:06.259 INFO [RECOGNIZER]Recognizer::Recognizer     [polly::Recognizer::Recognizer():/recognizer.cc:10]
+
+09/20/25 09:39:06.259 INFO [RECOGNIZER]DiyRecognizer::DiyRecognizer.     [polly::DiyRecognizer::DiyRecognizer():/diy-recognizer.cc:17]
+
+09/20/25 09:39:06.259 INFO [STATE_MACHINE]GetNetRecognizer [err_code=0]      [polly::StateMachine::GetNetRecognizer():/state-machine.cc:154]
+
+09/20/25 09:39:06.259 INFO [DATA_NET_INFO]DataNetInfo end.     [polly::DataNetInfo::DataNetInfo():/data-net-info.cc:197]
+
+09/20/25 09:39:06.259 INFO [DATA_NET_INFO]ReadNet params[netfile]      [polly::DataNetInfo::ReadNetInfo():/data-net-info.cc:295]
+
+09/20/25 09:39:06.259 INFO [DATA_NET_INFO]__ReadNetContent params[netfile]      [polly::DataNetInfo::__ReadNetContent():/data-net-info.cc:317]
+
+09/20/25 09:39:06.259 INFO [VOAS]LoadNet params[netfile]      [polly::Voas::LoadNet():/voas.cc:1212]
+
+09/20/25 09:39:06.259 INFO [VOAS]netfile[C:\up366ExamCache\books/AA3FD46D4D9C794AB43D998DB8E26479/AA3FD46D4D9C794AB43D998DB8E26479/../v1/pc/assets/net/test.net]      [polly::Voas::LoadNet():/voas.cc:1215]
+
+09/20/25 09:39:06.259 INFO [VOAS]LoadNetByFile     [polly::Voas::LoadNetByFile():/voas.cc:1174]
+
+09/20/25 09:39:06.259 INFO [VOAS]LoadNetByBinaryFile     [polly::Voas::LoadNetByBinaryFile():/voas.cc:1062]
+
+09/20/25 09:39:06.259 INFO [VOAS]Text(utf-8)[How do you do? How do you do?]     [polly::Voas::ToUtf8():/voas.cc:368]
+
+09/20/25 09:39:06.259 INFO [VOAS]LoadNetByBinaryFile [err_code=0]     [polly::Voas::LoadNetByBinaryFile():/voas.cc:1077]
+
+09/20/25 09:39:06.259 INFO [VOAS]LoadNetByFile [err_code=0]     [polly::Voas::LoadNetByFile():/voas.cc:1179]
+
+09/20/25 09:39:06.259 INFO [VOAS]LoadNet [err_code=0]     [polly::Voas::LoadNet():/voas.cc:1223]
+
+09/20/25 09:39:06.259 INFO [DATA_NET_INFO]Start to get confuse pron info     [polly::DataNetInfo::GetConfuseInfo():/data-net-info.cc:468]
+
+09/20/25 09:39:06.259 INFO [DATA_NET_INFO]0 words has confuse words     [polly::DataNetInfo::GetConfuseInfo():/data-net-info.cc:525]
+
+09/20/25 09:39:06.259 INFO [DATA_NET_INFO]ReadNet [err_code=0]      [polly::DataNetInfo::ReadNetInfo():/data-net-info.cc:312]
+
+09/20/25 09:39:06.259 INFO [STATE]Go into StateWaitData     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:06.259 INFO [STATE_MACHINE]Process [err_code=0]     [polly::StateMachine::Process():/state-machine.cc:119]
+
+09/20/25 09:39:06.259 INFO [LOG]PollySessionDataIn ElapsedTime:0ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 09:39:06.259 INFO [STATE_MACHINE]Process req: 4 param:wavfile     [polly::StateMachine::Process():/state-machine.cc:117]
+
+09/20/25 09:39:06.259 INFO [STATE]StateWaitData     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:06.259 INFO [STATE]Go into StateWaitWav     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:06.259 INFO [STATE]StateWaitWav     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:06.259 INFO [STATE]Go into StateDecoding     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:06.259 INFO [STATE]StateDecoding     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:06.260 INFO [RECOGNIZER]Recognizer::StreamDecode start.     [polly::Recognizer::StreamDecode():/recognizer.cc:18]
+
+09/20/25 09:39:06.260 INFO [RECOGNIZER]DiyRecognizer::BuildWfst.start.     [polly::DiyRecognizer::BuildWfst():/diy-recognizer.cc:25]
+
+09/20/25 09:39:06.260 INFO [WFST_BUILDER]WfstBuilder::WfstBuilder     [polly::WfstBuilder::WfstBuilder():/wfst-builder.cc:22]
+
+09/20/25 09:39:06.260 INFO [WFST_BUILDER]ReadAloudWfstBuilder:ReadAloudWfstBuilder     [polly::ReadAloudWfstBuilder::ReadAloudWfstBuilder():/wfst-builder.cc:260]
+
+09/20/25 09:39:06.260 INFO [WFST_BUILDER]ReadAloudWfstBuilder:Build     [polly::ReadAloudWfstBuilder::Build():/wfst-builder.cc:268]
+
+09/20/25 09:39:06.261 INFO [WFST_BUILDER]the file is not tochastic!     [polly::WfstStochastic():/wfst-builder.cc:74]
+
+09/20/25 09:39:06.262 INFO [WFST_BUILDER]the file is not tochastic!     [polly::WfstStochastic():/wfst-builder.cc:74]
+
+09/20/25 09:39:06.315 INFO [WFST_BUILDER]the file is not tochastic!     [polly::WfstStochastic():/wfst-builder.cc:74]
+
+09/20/25 09:39:06.316 INFO [WFST_BUILDER]ReadAloudWfstBuilder:Build end.     [polly::ReadAloudWfstBuilder::Build():/wfst-builder.cc:334]
+
+09/20/25 09:39:06.316 INFO [WFST_BUILDER]ReadAloudWfstBuilder:~ReadAloudWfstBuilder     [polly::ReadAloudWfstBuilder::~ReadAloudWfstBuilder():/wfst-builder.cc:264]
+
+09/20/25 09:39:06.316 INFO [WFST_BUILDER]WfstBuilder::~WfstBuilder     [polly::WfstBuilder::~WfstBuilder():/wfst-builder.cc:26]
+
+09/20/25 09:39:06.316 INFO [POLLY_LOG]DiyRecognizer::BuildWfst end. [err_code=0]     [polly::DiyRecognizer::BuildWfst():/diy-recognizer.cc:64]
+
+09/20/25 09:39:06.316 INFO [POLLY_LOG]DiyRecognizer::CreateDecoder start.     [polly::DiyRecognizer::CreateDecoder():/diy-recognizer.cc:69]
+
+09/20/25 09:39:06.316 INFO [DECODER]Decoder     [polly::Decoder::Decoder():/decoder.cc:37]
+
+09/20/25 09:39:06.316 INFO [DECODER]VadAcInit     [polly::Decoder::VadAcInit():/decoder.cc:327]
+
+09/20/25 09:39:06.317 WARNING Error, no surviving tokens: frame is -1     [kaldi::LatticeFasterOnlineDecoder::ProcessNonemitting():/lattice-faster-online-decoder.cc:999]
+
+09/20/25 09:39:06.317 INFO [DECODER]Decoder end!     [polly::Decoder::Decoder():/decoder.cc:86]
+
+09/20/25 09:39:06.317 INFO [POLLY_LOG]DiyRecognizer::CreateDecoder end.     [polly::DiyRecognizer::CreateDecoder():/diy-recognizer.cc:77]
+
+09/20/25 09:39:06.317 INFO [DECODER]SpeechIn params[wavfile] data_len[0]      [polly::Decoder::StreamDecode():/decoder.cc:118]
+
+09/20/25 09:39:06.317 INFO [POLLY_LOG]Parse: C:\up366ExamCache\users\EE5D1C72A4A8FEF4CAF833894B94E64C\26167784\record\\21-testRecord.wav     [polly::Riff::ParseWave():/riff.cc:8]
+
+09/20/25 09:39:06.317 INFO [POLLY_LOG]Parse end!     [polly::Riff::ParseWave():/riff.cc:104]
+
+09/20/25 09:39:06.610 INFO [DECODER]SpeechIn Success.     [polly::Decoder::StreamDecode():/decoder.cc:161]
+
+09/20/25 09:39:06.610 INFO [RECOGNIZER]Recognizer::StreamDecode end. [err_code=0]     [polly::Recognizer::StreamDecode():/recognizer.cc:32]
+
+09/20/25 09:39:06.610 INFO [STATE]Go into StateWaitWav     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:06.610 INFO [STATE_MACHINE]Process [err_code=0]     [polly::StateMachine::Process():/state-machine.cc:119]
+
+09/20/25 09:39:06.610 INFO [LOG]PollySessionSpeechIn ElapsedTime:350ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 09:39:06.610 INFO [STATE_MACHINE]Process req: 6 param:up366     [polly::StateMachine::Process():/state-machine.cc:117]
+
+09/20/25 09:39:06.610 INFO [STATE]StateWaitWav     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:06.610 INFO [STATE]Go into StateFinishDecode     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:06.610 INFO [STATE]StateFinishDecode     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:06.610 INFO [STATE_MACHINE]GetJson     [polly::StateMachine::GetJson():/state-machine.cc:224]
+
+09/20/25 09:39:06.610 INFO [STATE_MACHINE]GetJson [err_code=0]      [polly::StateMachine::GetJson():/state-machine.cc:236]
+
+09/20/25 09:39:06.610 INFO [RECOGNIZER]Recognizer::CompleteDecode start.     [polly::Recognizer::CompleteDecode():/recognizer.cc:37]
+
+09/20/25 09:39:06.610 INFO [DECODER]CompleteDecode     [polly::Decoder::CompleteDecode():/decoder.cc:183]
+
+09/20/25 09:39:06.610 INFO [DECODER]ComputeFinalMd5     [polly::Decoder::ComputeFinalMd5():/decoder.cc:475]
+
+09/20/25 09:39:06.635 INFO [DECODER]DecodePostProcessingA     [polly::Decoder::DecodePostProcessingA():/decoder.cc:376]
+
+09/20/25 09:39:06.635 INFO [DECODER]DecodePostProcessingA [err_code=0]      [polly::Decoder::DecodePostProcessingA():/decoder.cc:392]
+
+09/20/25 09:39:06.635 INFO [DECODER]CompleteDecode [err_code=0]      [polly::Decoder::CompleteDecode():/decoder.cc:274]
+
+09/20/25 09:39:06.635 INFO [RECOGNIZER]Recognizer::CompleteDecode [err_code=0]     [polly::Recognizer::CompleteDecode():/recognizer.cc:43]
+
+09/20/25 09:39:06.635 INFO [POLLY_LOG]DiyRecognizer::SetRecognition recognition.size(): 8     [polly::DiyRecognizer::SetRecognition():/diy-recognizer.cc:143]
+
+09/20/25 09:39:06.635 INFO [STATE]Go into StateDecoded     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:06.635 INFO [STATE]StateDecoded     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:06.635 INFO [STATE]Go into StateScoring     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:06.635 INFO [STATE]StateScoring     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:06.635 INFO [STATE_MACHINE]GetJson     [polly::StateMachine::GetJson():/state-machine.cc:224]
+
+09/20/25 09:39:06.635 INFO [STATE_MACHINE]GetJson [err_code=0]      [polly::StateMachine::GetJson():/state-machine.cc:236]
+
+09/20/25 09:39:06.635 INFO [STATE_MACHINE]GetScorer     [polly::StateMachine::GetScorer():/state-machine.cc:241]
+
+09/20/25 09:39:06.635 INFO [STATE_MACHINE]QuestionType : Sentence     [polly::StateMachine::GetScorer():/state-machine.cc:243]
+
+09/20/25 09:39:06.635 INFO [POLLY_LOG]Scorer     [polly::Scorer::Scorer():/scorer.cc:8]
+
+09/20/25 09:39:06.635 INFO [PA_SCORE_INTEG]PaScoreIntegration     [polly::PaScoreIntegration::PaScoreIntegration():/pa-score-integration.cc:20]
+
+09/20/25 09:39:06.635 INFO [SCORER]PaSentenceScorer     [polly::PaSentenceScorer::PaSentenceScorer():/pa-sentence-scorer.cc:16]
+
+09/20/25 09:39:06.635 INFO [STATE_MACHINE]GetScorer [err_code=0]      [polly::StateMachine::GetScorer():/state-machine.cc:379]
+
+09/20/25 09:39:06.636 INFO [POLLY_LOG]ReadJsonFile     [polly::ReadJsonFile():/json.cc:136]
+
+09/20/25 09:39:06.636 INFO [POLLY_LOG]model2/score/readaloud/score-basic-feature.json:FILE OK     [polly::ReadPollyFile():/util.cc:337]
+
+09/20/25 09:39:06.636 INFO [POLLY_LOG]ReadJsonFile end!     [polly::ReadJsonFile():/json.cc:151]
+
+09/20/25 09:39:06.636 INFO [SCORER]word-gop-mean[2.8]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:529]
+
+09/20/25 09:39:06.636 INFO [SCORER]word-gop-var[0.8]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:530]
+
+09/20/25 09:39:06.636 INFO [SCORER]word-weight[0]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:531]
+
+09/20/25 09:39:06.636 INFO [SCORER]score-factor[1.2]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:532]
+
+09/20/25 09:39:06.636 INFO [SCORER]svm-fluency[model2/score/readaloud/svm-fluency.model]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:533]
+
+09/20/25 09:39:06.636 INFO [SCORER]svm_accuracy_first[model2/score/readaloud/svm_accuracy_strict.model]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:534]
+
+09/20/25 09:39:06.636 INFO [SCORER]svm_accuracy_sencond[model2/score/readaloud/svm_accuracy_normal.model]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:535]
+
+09/20/25 09:39:06.636 INFO [SCORER]svm_accuracy_third[model2/score/readaloud/svm_accuracy_lenient.model]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:536]
+
+09/20/25 09:39:06.636 INFO [SCORER]score-basic-feature[model2/score/readaloud/score-basic-feature.json]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:537]
+
+09/20/25 09:39:06.636 INFO [STATE]Error : StateScoring path_recognizer failed.     [polly::StateScoring::Process():/state.cc:1225]
+
+09/20/25 09:39:06.636 INFO [STATE]Error : StateScoring asr_recognizer failed.     [polly::StateScoring::Process():/state.cc:1231]
+
+09/20/25 09:39:06.636 INFO [SCORER]Multi Pass Scoring     [polly::PaSentenceScorer::Scoring():/pa-sentence-scorer.cc:566]
+
+09/20/25 09:39:06.636 INFO [DATA_UTIL]ProcessedDecoderData begin.     [polly::ProcessedDecoderData():/data-util.cc:16]
+
+09/20/25 09:39:06.636 INFO [DATA_UTIL]temp_tag_processed_decoder_data.iVec2_phone_split.size = 19     [polly::ProcessedDecoderData():/data-util.cc:37]
+
+09/20/25 09:39:06.636 INFO [DATA_UTIL]word_ids.size = 8, temp_tag_processed_decoder_data.iVec2_word_split.size = 8 DecoderData.recognition.size(): 8     [polly::ProcessedDecoderData():/data-util.cc:38]
+
+09/20/25 09:39:06.636 INFO [DATA_UTIL]temp_tag_processed_decoder_data.iVec_each_sentence_wordnum.size = 1     [polly::ProcessedDecoderData():/data-util.cc:140]
+
+09/20/25 09:39:06.636 INFO [DATA_UTIL]ProcessedDecoderData end.     [polly::ProcessedDecoderData():/data-util.cc:143]
+
+09/20/25 09:39:06.636 INFO [DATA_UTIL]ProcessedDecoderData begin.     [polly::ProcessedDecoderData():/data-util.cc:16]
+
+09/20/25 09:39:06.636 INFO [DATA_UTIL]temp_tag_processed_decoder_data.iVec2_phone_split.size = 0     [polly::ProcessedDecoderData():/data-util.cc:37]
+
+09/20/25 09:39:06.636 INFO [DATA_UTIL]word_ids.size = 0, temp_tag_processed_decoder_data.iVec2_word_split.size = 0 DecoderData.recognition.size(): 0     [polly::ProcessedDecoderData():/data-util.cc:38]
+
+09/20/25 09:39:06.636 INFO [DATA_UTIL]temp_tag_processed_decoder_data.iVec_each_sentence_wordnum.size = 0     [polly::ProcessedDecoderData():/data-util.cc:140]
+
+09/20/25 09:39:06.636 INFO [DATA_UTIL]ProcessedDecoderData end.     [polly::ProcessedDecoderData():/data-util.cc:143]
+
+09/20/25 09:39:06.636 INFO [SCORER]PaSentenceScorer::SetJsonValue [err_code=0]     [polly::PaSentenceScorer::__SetData():/pa-sentence-scorer.cc:560]
+
+09/20/25 09:39:06.636 INFO [SCORER]Scoring     [polly::PaScoreIntegration::OnePassScoring():/pa-score-integration.cc:80]
+
+09/20/25 09:39:06.636 INFO [PA_SCORE_INTEG][DoPreprocess] begin.     [polly::PaScoreIntegration::DoPreprocess():/pa-score-integration.cc:177]
+
+09/20/25 09:39:06.636 INFO [PA_SCORE_INTEG]__BasePreprocess begin.     [polly::PaScoreIntegration::__BasePreprocess():/pa-score-integration.cc:335]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]__BasePreprocess [err_code=0]     [polly::PaScoreIntegration::__BasePreprocess():/pa-score-integration.cc:486]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]__BasePreprocess end.     [polly::PaScoreIntegration::__BasePreprocess():/pa-score-integration.cc:487]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]JudgmnetRepeated begin.     [polly::PaScoreIntegration::__JudgmentRepeated():/pa-score-integration.cc:494]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]JudgmnetRepeated end!     [polly::PaScoreIntegration::__JudgmentRepeated():/pa-score-integration.cc:544]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]__MisPronDet begin!     [polly::PaScoreIntegration::__MisPronDet():/pa-score-integration.cc:657]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]__DealOverShortRec begin!     [polly::PaScoreIntegration::__DealOverShortRec():/pa-score-integration.cc:549]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]__DealOverShortRec end!     [polly::PaScoreIntegration::__DealOverShortRec():/pa-score-integration.cc:652]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]__MisPronDet end!     [polly::PaScoreIntegration::__MisPronDet():/pa-score-integration.cc:887]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]__DecodeSilInfo begin!     [polly::PaScoreIntegration::__DecodeSilInfo():/pa-score-integration.cc:893]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]__DecodeSilInfo end!     [polly::PaScoreIntegration::__DecodeSilInfo():/pa-score-integration.cc:945]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG][DoPreprocess] end.     [polly::PaScoreIntegration::DoPreprocess():/pa-score-integration.cc:215]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]ComputePhoneInfo begin.     [polly::PaScoreIntegration::ComputePhoneInfo():/pa-score-integration.cc:1165]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]__PhoneScoreInfo begin.     [polly::PaScoreIntegration::__PhoneScoreInfo():/pa-score-integration.cc:951]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]__PhoneScoreInfo end.     [polly::PaScoreIntegration::__PhoneScoreInfo():/pa-score-integration.cc:1001]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]__PhoneHundredScore begin.     [polly::PaScoreIntegration::__PhoneHundredScore():/pa-score-integration.cc:1007]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]__PhoneHundredScore end.     [polly::PaScoreIntegration::__PhoneHundredScore():/pa-score-integration.cc:1063]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]__PhoneIpaInfo begin.     [polly::PaScoreIntegration::__PhoneIpaInfo():/pa-score-integration.cc:1069]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]__PhoneIpaInfo end.     [polly::PaScoreIntegration::__PhoneIpaInfo():/pa-score-integration.cc:1159]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]ComputePhoneInfo end.     [polly::PaScoreIntegration::ComputePhoneInfo():/pa-score-integration.cc:1182]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]ComputeWordInfo begin.     [polly::PaScoreIntegration::ComputeWordInfo():/pa-score-integration.cc:1188]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]ComputeWordInfo end.     [polly::PaScoreIntegration::ComputeWordInfo():/pa-score-integration.cc:1273]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]ComputeSentenceScore start.     [polly::PaScoreIntegration::ComputeSentenceScore():/pa-score-integration.cc:222]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]__ExtractSentenceFeature begin.     [polly::PaScoreIntegration::__ExtractSentenceFeature():/pa-score-integration.cc:2345]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]__Feature_Sentence_Rejection begin.     [polly::PaScoreIntegration::__Feature_Sentence_Rejection():/pa-score-integration.cc:1279]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]__Feature_Sentence_Rejection end.     [polly::PaScoreIntegration::__Feature_Sentence_Rejection():/pa-score-integration.cc:1301]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]__Feature_Sentence_Weight begin.     [polly::PaScoreIntegration::__Feature_Sentence_Weight():/pa-score-integration.cc:1313]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]__Feature_Sentence_Weight end.     [polly::PaScoreIntegration::__Feature_Sentence_Weight():/pa-score-integration.cc:1348]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]__Feature_Sentence_Speed begin.     [polly::PaScoreIntegration::__Feature_Sentence_Speed():/pa-score-integration.cc:1419]
+
+09/20/25 09:39:06.637 WARNING [PA_SCORE_INTEG]There is no punctuation_index, The default value is used!!!     [polly::PaScoreIntegration::__Feature_Sentence_Speed():/pa-score-integration.cc:1456]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]__Feature_Sentence_Speed end.     [polly::PaScoreIntegration::__Feature_Sentence_Speed():/pa-score-integration.cc:1583]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]__Feature_Sentence_Duration begin.     [polly::PaScoreIntegration::__Feature_Sentence_Duration():/pa-score-integration.cc:1589]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]__Feature_Sentence_Duration end.     [polly::PaScoreIntegration::__Feature_Sentence_Duration():/pa-score-integration.cc:1607]
+
+09/20/25 09:39:06.637 INFO [PA_SCORE_INTEG]__Feature_Sentence_Accuracy begin.     [polly::PaScoreIntegration::__Feature_Sentence_Accuracy():/pa-score-integration.cc:1613]
+
+09/20/25 09:39:06.638 INFO [LIBSVM]svm_load_model_xor begin.     [svm_load_model_xor():/libsvm.cc:629]
+
+09/20/25 09:39:06.646 INFO [POLLY_LOG]model2/score/readaloud/svm_accuracy_normal.model:FILE OK     [polly::ReadPollyFile():/util.cc:337]
+
+09/20/25 09:39:06.800 INFO [LIBSVM]svm_load_model_xor end.     [svm_load_model_xor():/libsvm.cc:858]
+
+09/20/25 09:39:06.801 INFO [PA_SCORE_INTEG]__Feature_Sentence_Accuracy end.     [polly::PaScoreIntegration::__Feature_Sentence_Accuracy():/pa-score-integration.cc:2106]
+
+09/20/25 09:39:06.801 INFO [PA_SCORE_INTEG]__Feature_Sentence_Fluency begin.     [polly::PaScoreIntegration::__Feature_Sentence_Fluency():/pa-score-integration.cc:2293]
+
+09/20/25 09:39:06.801 INFO [PA_SCORE_INTEG]__Default_Feature_Sentence_Fluency begin.     [polly::PaScoreIntegration::__Default_Feature_Sentence_Fluency():/pa-score-integration.cc:2122]
+
+09/20/25 09:39:06.801 WARNING [PA_SCORE_INTEG]the sentence index:0has no punctuation_index, The default value is used!!!     [polly::PaScoreIntegration::__Default_Feature_Sentence_Fluency():/pa-score-integration.cc:2139]
+
+09/20/25 09:39:06.801 INFO [LIBSVM]svm_load_model_xor begin.     [svm_load_model_xor():/libsvm.cc:629]
+
+09/20/25 09:39:06.802 INFO [POLLY_LOG]model2/score/readaloud/svm-fluency.model:FILE OK     [polly::ReadPollyFile():/util.cc:337]
+
+09/20/25 09:39:06.813 INFO [LIBSVM]svm_load_model_xor end.     [svm_load_model_xor():/libsvm.cc:858]
+
+09/20/25 09:39:06.813 INFO [PA_SCORE_INTEG]__Default_Feature_Sentence_Fluency end.     [polly::PaScoreIntegration::__Default_Feature_Sentence_Fluency():/pa-score-integration.cc:2287]
+
+09/20/25 09:39:06.813 INFO [PA_SCORE_INTEG]__Feature_Sentence_Fluency end.     [polly::PaScoreIntegration::__Feature_Sentence_Fluency():/pa-score-integration.cc:2299]
+
+09/20/25 09:39:06.813 INFO [PA_SCORE_INTEG]__Feature_Sentence_Completion begin.     [polly::PaScoreIntegration::__Feature_Sentence_Completion():/pa-score-integration.cc:2305]
+
+09/20/25 09:39:06.813 INFO [PA_SCORE_INTEG]__Feature_Sentence_Completion end.     [polly::PaScoreIntegration::__Feature_Sentence_Completion():/pa-score-integration.cc:2339]
+
+09/20/25 09:39:06.813 INFO [PA_SCORE_INTEG]__ExtractSentenceFeature end.     [polly::PaScoreIntegration::__ExtractSentenceFeature():/pa-score-integration.cc:2389]
+
+09/20/25 09:39:06.813 INFO [PA_SCORE_INTEG]ComputeSentenceScore end.     [polly::PaScoreIntegration::ComputeSentenceScore():/pa-score-integration.cc:277]
+
+09/20/25 09:39:06.813 INFO [PA_SCORE_INTEG]ComputeParagraphScore start.     [polly::PaScoreIntegration::ComputeParagraphScore():/pa-score-integration.cc:284]
+
+09/20/25 09:39:06.813 INFO [PA_SCORE_INTEG]__ExtractParagraphFeature begin.     [polly::PaScoreIntegration::__ExtractParagraphFeature():/pa-score-integration.cc:2395]
+
+09/20/25 09:39:06.813 INFO [PA_SCORE_INTEG]__ExtractParagraphFeature end.     [polly::PaScoreIntegration::__ExtractParagraphFeature():/pa-score-integration.cc:2464]
+
+09/20/25 09:39:06.813 INFO [PA_SCORE_INTEG]ComputeParagraphScore end.     [polly::PaScoreIntegration::ComputeParagraphScore():/pa-score-integration.cc:317]
+
+09/20/25 09:39:06.813 INFO [PA_SCORE_INTEG]GetResult end.     [polly::PaScoreIntegration::GetResult():/pa-score-integration.cc:322]
+
+09/20/25 09:39:06.813 INFO [PA_SCORE_INTEG]__SetOutData begin.     [polly::PaScoreIntegration::__SetOutData():/pa-score-integration.cc:2602]
+
+09/20/25 09:39:06.813 INFO [PA_DATA]SetSentsInfo begin.     [polly::SetSentsInfo():/pa-data.cc:160]
+
+09/20/25 09:39:06.813 INFO [PA_DATA]SetWordsInfo begin.     [polly::SetWordsInfo():/pa-data.cc:258]
+
+09/20/25 09:39:06.813 INFO [PA_DATA]SetPhonesInfo begin.     [polly::SetPhonesInfo():/pa-data.cc:336]
+
+09/20/25 09:39:06.813 INFO [PA_DATA]SetPhonesInfo end.     [polly::SetPhonesInfo():/pa-data.cc:412]
+
+09/20/25 09:39:06.813 INFO [PA_DATA]SetPhonesInfo begin.     [polly::SetPhonesInfo():/pa-data.cc:336]
+
+09/20/25 09:39:06.813 INFO [PA_DATA]SetPhonesInfo end.     [polly::SetPhonesInfo():/pa-data.cc:412]
+
+09/20/25 09:39:06.813 INFO [PA_DATA]SetPhonesInfo begin.     [polly::SetPhonesInfo():/pa-data.cc:336]
+
+09/20/25 09:39:06.813 INFO [PA_DATA]SetPhonesInfo end.     [polly::SetPhonesInfo():/pa-data.cc:412]
+
+09/20/25 09:39:06.813 INFO [PA_DATA]SetPhonesInfo begin.     [polly::SetPhonesInfo():/pa-data.cc:336]
+
+09/20/25 09:39:06.813 INFO [PA_DATA]SetPhonesInfo end.     [polly::SetPhonesInfo():/pa-data.cc:412]
+
+09/20/25 09:39:06.813 INFO [PA_DATA]SetPhonesInfo begin.     [polly::SetPhonesInfo():/pa-data.cc:336]
+
+09/20/25 09:39:06.813 INFO [PA_DATA]SetPhonesInfo end.     [polly::SetPhonesInfo():/pa-data.cc:412]
+
+09/20/25 09:39:06.813 INFO [PA_DATA]SetPhonesInfo begin.     [polly::SetPhonesInfo():/pa-data.cc:336]
+
+09/20/25 09:39:06.813 INFO [PA_DATA]SetPhonesInfo end.     [polly::SetPhonesInfo():/pa-data.cc:412]
+
+09/20/25 09:39:06.813 INFO [PA_DATA]SetPhonesInfo begin.     [polly::SetPhonesInfo():/pa-data.cc:336]
+
+09/20/25 09:39:06.813 INFO [PA_DATA]SetPhonesInfo end.     [polly::SetPhonesInfo():/pa-data.cc:412]
+
+09/20/25 09:39:06.813 INFO [PA_DATA]SetPhonesInfo begin.     [polly::SetPhonesInfo():/pa-data.cc:336]
+
+09/20/25 09:39:06.814 INFO [PA_DATA]SetPhonesInfo end.     [polly::SetPhonesInfo():/pa-data.cc:412]
+
+09/20/25 09:39:06.814 INFO [PA_DATA]SetWordsInfo end.     [polly::SetWordsInfo():/pa-data.cc:331]
+
+09/20/25 09:39:06.814 INFO [PA_DATA]SetMisInfo begin.     [polly::SetMisInfo():/pa-data.cc:715]
+
+09/20/25 09:39:06.814 WARNING [PA_DATA]There is no punctuation_index, The default value is used!!!     [polly::SetMisInfo():/pa-data.cc:871]
+
+09/20/25 09:39:06.814 WARNING [PA_DATA]There is no punctuation_index, The default value is used!!!     [polly::SetMisInfo():/pa-data.cc:871]
+
+09/20/25 09:39:06.814 WARNING [PA_DATA]There is no punctuation_index, The default value is used!!!     [polly::SetMisInfo():/pa-data.cc:871]
+
+09/20/25 09:39:06.814 WARNING [PA_DATA]There is no punctuation_index, The default value is used!!!     [polly::SetMisInfo():/pa-data.cc:871]
+
+09/20/25 09:39:06.814 WARNING [PA_DATA]There is no punctuation_index, The default value is used!!!     [polly::SetMisInfo():/pa-data.cc:871]
+
+09/20/25 09:39:06.814 WARNING [PA_DATA]There is no punctuation_index, The default value is used!!!     [polly::SetMisInfo():/pa-data.cc:871]
+
+09/20/25 09:39:06.814 WARNING [PA_DATA]There is no punctuation_index, The default value is used!!!     [polly::SetMisInfo():/pa-data.cc:871]
+
+09/20/25 09:39:06.814 WARNING [PA_DATA]There is no punctuation_index, The default value is used!!!     [polly::SetMisInfo():/pa-data.cc:871]
+
+09/20/25 09:39:06.814 INFO [PA_DATA]SetMisInfo end.     [polly::SetMisInfo():/pa-data.cc:904]
+
+09/20/25 09:39:06.814 INFO [PA_DATA]SetSentsInfo end.     [polly::SetSentsInfo():/pa-data.cc:245]
+
+09/20/25 09:39:06.814 INFO [PA_SCORE_INTEG]__SetOutData end.     [polly::PaScoreIntegration::__SetOutData():/pa-score-integration.cc:2701]
+
+09/20/25 09:39:06.814 INFO [PA_SCORE_INTEG]GetResult end.     [polly::PaScoreIntegration::GetResult():/pa-score-integration.cc:328]
+
+09/20/25 09:39:06.814 INFO [PA_SCORE_INTEG][GetBestPass] begin.     [polly::PaScoreIntegration::GetBestPass():/pa-score-integration.cc:144]
+
+09/20/25 09:39:06.814 INFO [PA_SCORE_INTEG]there is only one pass.     [polly::PaScoreIntegration::GetBestPass():/pa-score-integration.cc:146]
+
+09/20/25 09:39:06.814 INFO [SCORER]Multi Pass Scoring end !!     [polly::PaSentenceScorer::Scoring():/pa-sentence-scorer.cc:606]
+
+09/20/25 09:39:06.814 INFO [STATE_MACHINE]GetJson     [polly::StateMachine::GetJson():/state-machine.cc:224]
+
+09/20/25 09:39:06.814 INFO [STATE_MACHINE]GetJson [err_code=0]      [polly::StateMachine::GetJson():/state-machine.cc:236]
+
+09/20/25 09:39:06.814 INFO [SCORER]GetJson     [polly::Scorer::GetJson():/scorer.cc:16]
+
+09/20/25 09:39:06.814 INFO [SCORER]GetBasicJson     [polly::PaSentenceScorer::GetBasicJson():/pa-sentence-scorer.cc:615]
+
+09/20/25 09:39:06.814 INFO [PA_DATA]StructToJson begin.     [polly::StructToJson():/pa-data.cc:935]
+
+09/20/25 09:39:06.814 INFO [PA_DATA]StructToJson end.     [polly::StructToJson():/pa-data.cc:1056]
+
+09/20/25 09:39:06.814 INFO [SCORER]GetBasicJson end!     [polly::PaSentenceScorer::GetBasicJson():/pa-sentence-scorer.cc:618]
+
+09/20/25 09:39:06.814 INFO [SCORER]GetJson error-code:0     [polly::Scorer::GetJson():/scorer.cc:29]
+
+09/20/25 09:39:06.814 INFO [SCORER]~PaSentenceScorer     [polly::PaSentenceScorer::~PaSentenceScorer():/pa-sentence-scorer.cc:26]
+
+09/20/25 09:39:06.814 INFO [PA_SCORE_INTEG]~PaScoreIntegration     [polly::PaScoreIntegration::~PaScoreIntegration():/pa-score-integration.cc:23]
+
+09/20/25 09:39:06.814 INFO [POLLY_LOG]~ScoreInteration     [polly::ScoreIntegration::~ScoreIntegration():/score-integration.cc:9]
+
+09/20/25 09:39:06.814 INFO [POLLY_LOG]~Scorer     [polly::Scorer::~Scorer():/scorer.cc:12]
+
+09/20/25 09:39:06.814 INFO [RECOGNIZER]DiyRecognizer::~DiyRecognizer.     [polly::DiyRecognizer::~DiyRecognizer():/diy-recognizer.cc:21]
+
+09/20/25 09:39:06.814 INFO [RECOGNIZER]Recognizer::~Recognizer     [polly::Recognizer::~Recognizer():/recognizer.cc:14]
+
+09/20/25 09:39:06.814 INFO [DECODER]~Decoder     [polly::Decoder::~Decoder():/decoder.cc:91]
+
+09/20/25 09:39:06.815 INFO [STATE]Go into StateScored     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:06.815 INFO [STATE]StateScored     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:06.815 INFO [STATE]Go into StateGetScore     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:06.815 INFO [STATE]StateGetScore     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:06.815 INFO [STATE_MACHINE]GetJson     [polly::StateMachine::GetJson():/state-machine.cc:224]
+
+09/20/25 09:39:06.815 INFO [STATE_MACHINE]GetJson [err_code=0]      [polly::StateMachine::GetJson():/state-machine.cc:236]
+
+09/20/25 09:39:06.815 INFO [POLLY_LOG]SetParam key:result value:{
+    "engine_type": "PART_A",
+    "version": "4.3.1",
+    "score_type": "Sentence",
+    "MD5": "ffdbc6dc8270dc063192d743debbe244",
+    "score": 83.93,
+    "pronounce": 87.22,
+    "completion": 100.0,
+    "fluency": 70.76,
+    "selfcorrect": 0,
+    "rhythm": 70.76,
+    "speed": 0.0,
+    "audio_content": 0,
+    "repeated_content": 0,
+    "repeated_num": 1,
+    "repeated_choose_id": 0,
+    "score_level_type": 2,
+    "score_factor": 1.2,
+    "isReject": 0,
+    "abnormal": false,
+    "sil_num": 1,
+    "sil_len": 13,
+    "audio_quality": 1,
+    "exam_check": 0,
+    "exam_check_switch": 0,
+    "wav_duration": 5.05,
+    "volume": "normal",
+    "volume_size": -1.0,
+    "asr_recognition": "",
+    "net_recognition": "How do you do How do you do",
+    "sentences": [
+        {
+            "score": 83.93,
+            "isReject": 0,
+            "speed": 90.0,
+            "pronounce": 87.22,
+            "completion": 100.0,
+            "fluency": 70.76,
+            "selfcorrect": 0,
+            "sent_start": 0.5,
+            "sent_end": 3.0,
+            "sent_longsil_num": 0,
+            "text": "How do you do? How do you do?",
+            "words": [
+                {
+                    "content": "How",
+                    "score": 86.47,
+                    "pronounce": 86.47,
+                    "start": 0,
+                    "length": 3,
+                    "pho": [
+                        {
+                            "phone_ipa": "h",
+                            "phone_id": 536870927,
+                            "phone_score": 85.34,
+                            "phone_start": 17,
+                            "phone_end": 21
+                        },
+                        {
+                            "phone_ipa": "aʊ",
+                            "phone_id": 268435471,
+                            "phone_score": 87.6,
+                            "phone_start": 21,
+                            "phone_end": 26
+                        }
+                    ]
+                },
+                {
+                    "content": "do",
+                    "score": 94.33,
+                    "pronounce": 94.33,
+                    "start": 4,
+                    "length": 2,
+                    "pho": [
+                        {
+                            "phone_ipa": "d",
+                            "phone_id": 536870915,
+                            "phone_score": 93.24,
+                            "phone_start": 26,
+                            "phone_end": 30
+                        },
+                        {
+                            "phone_ipa": "uː",
+                            "phone_id": 268435465,
+                            "phone_score": 95.41,
+                            "phone_start": 30,
+                            "phone_end": 32
+                        }
+                    ]
+                },
+                {
+                    "content": "you",
+                    "score": 89.28,
+                    "pronounce": 89.28,
+                    "start": 7,
+                    "length": 3,
+                    "pho": [
+                        {
+                            "phone_ipa": "j",
+                            "phone_id": 536870938,
+                            "phone_score": 85.93,
+                            "phone_start": 32,
+                            "phone_end": 34
+                        },
+                        {
+                            "phone_ipa": "ə",
+                            "phone_id": 268435466,
+                            "phone_score": 92.63,
+                            "phone_start": 34,
+                            "phone_end": 36
+                        }
+                    ]
+                },
+                {
+                    "content": "do",
+                    "score": 77.15,
+                    "pronounce": 77.15,
+                    "start": 11,
+                    "length": 2,
+                    "pho": [
+                        {
+                            "phone_ipa": "d",
+                            "phone_id": 536870915,
+                            "phone_score": 77.08,
+                            "phone_start": 36,
+                            "phone_end": 39
+                        },
+                        {
+                            "phone_ipa": "uː",
+                            "phone_id": 268435465,
+                            "phone_score": 77.22,
+                            "phone_start": 39,
+                            "phone_end": 52
+                        }
+                    ]
+                },
+                {
+                    "content": "How",
+                    "score": 85.44,
+                    "pronounce": 85.44,
+                    "start": 15,
+                    "length": 3,
+                    "pho": [
+                        {
+                            "phone_ipa": "h",
+                            "phone_id": 536870927,
+                            "phone_score": 81.49,
+                            "phone_start": 65,
+                            "phone_end": 71
+                        },
+                        {
+                            "phone_ipa": "aʊ",
+                            "phone_id": 268435471,
+                            "phone_score": 89.39,
+                            "phone_start": 71,
+                            "phone_end": 75
+                        }
+                    ]
+                },
+                {
+                    "content": "do",
+                    "score": 95.53,
+                    "pronounce": 95.53,
+                    "start": 19,
+                    "length": 2,
+                    "pho": [
+                        {
+                            "phone_ipa": "d",
+                            "phone_id": 536870915,
+                            "phone_score": 94.59,
+                            "phone_start": 75,
+                            "phone_end": 78
+                        },
+                        {
+                            "phone_ipa": "uː",
+                            "phone_id": 268435465,
+                            "phone_score": 96.46,
+                            "phone_start": 78,
+                            "phone_end": 80
+                        }
+                    ]
+                },
+                {
+                    "content": "you",
+                    "score": 89.7,
+                    "pronounce": 89.7,
+                    "start": 22,
+                    "length": 3,
+                    "pho": [
+                        {
+                            "phone_ipa": "j",
+                            "phone_id": 536870938,
+                            "phone_score": 91.97,
+                            "phone_start": 80,
+                            "phone_end": 82
+                        },
+                        {
+                            "phone_ipa": "uː",
+                            "phone_id": 268435465,
+                            "phone_score": 87.42,
+                            "phone_start": 82,
+                            "phone_end": 83
+                        }
+                    ]
+                },
+                {
+                    "content": "do",
+                    "score": 80.91,
+                    "pronounce": 80.91,
+                    "start": 26,
+                    "length": 2,
+                    "pho": [
+                        {
+                            "phone_ipa": "d",
+                            "phone_id": 536870915,
+                            "phone_score": 90.64,
+                            "phone_start": 83,
+                            "phone_end": 87
+                        },
+                        {
+                            "phone_ipa": "uː",
+                            "phone_id": 268435465,
+                            "phone_score": 71.18,
+                            "phone_start": 87,
+                            "phone_end": 101
+                        }
+                    ]
+                }
+            ],
+            "readaloud_content": [
+                {
+                    "content": "How",
+                    "FA_result": "How",
+                    "error_type": "correct",
+                    "word_start": 0.5,
+                    "word_end": 0.75,
+                    "selfcorrect": 0
+                },
+                {
+                    "content": "do",
+                    "FA_result": "do",
+                    "error_type": "correct",
+                    "word_start": 0.77,
+                    "word_end": 0.93,
+                    "selfcorrect": 0
+                },
+                {
+                    "content": "you",
+                    "FA_result": "you",
+                    "error_type": "correct",
+                    "word_start": 0.95,
+                    "word_end": 1.04,
+                    "selfcorrect": 0
+                },
+                {
+                    "content": "do",
+                    "FA_result": "do",
+                    "error_type": "correct",
+                    "word_start": 1.08,
+                    "word_end": 1.52,
+                    "selfcorrect": 0
+                },
+                {
+                    "content": "How",
+                    "FA_result": "How",
+                    "error_type": "correct",
+                    "word_start": 1.95,
+                    "word_end": 2.22,
+                    "selfcorrect": 0
+                },
+                {
+                    "content": "do",
+                    "FA_result": "do",
+                    "error_type": "correct",
+                    "word_start": 2.25,
+                    "word_end": 2.36,
+                    "selfcorrect": 0
+                },
+                {
+                    "content": "you",
+                    "FA_result": "you",
+                    "error_type": "correct",
+                    "word_start": 2.4,
+                    "word_end": 2.46,
+                    "selfcorrect": 0
+                },
+                {
+                    "content": "do",
+                    "FA_result": "do",
+                    "error_type": "correct",
+                    "word_start": 2.49,
+                    "word_end": 3.0,
+                    "selfcorrect": 0
+                }
+            ]
+        }
+    ],
+    "decoding_type": "FA",
+    "take_time": 0.55,
+    "real_time_rate": 0.11,
+    "execution_time": "2025-09-20 09:39:06",
+    "wav_data_path": "UQzpcdXAzNjZFeGFtQ2FjaGVcdXNlcnNcRUU1RDFDNzJBNEE4RkVGNENBRjgzMzg5NEI5NEU2NENcMjYxNjc3ODRccmVjb3JkXFwyMS10ZXN0UmVjb3JkLndhdg==",
+    "wav_data_type": "FileData",
+    "net_data_path": [
+        "UQzpcdXAzNjZFeGFtQ2FjaGVcYm9va3MvQUEzRkQ0NkQ0RDlDNzk0QUI0M0Q5OThEQjhFMjY0NzkvQUEzRkQ0NkQ0RDlDNzk0QUI0M0Q5OThEQjhFMjY0NzkvLi4vdjEvcGMvYXNzZXRzL25ldC90ZXN0Lm5ldA=="
+    ],
+    "low_precision": 0
+}     [polly::SharedParameters::SetParam():/shared-parameters.cc:53]
+
+09/20/25 09:39:06.815 INFO [STATE]Go into StateScored     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:06.815 INFO [STATE_MACHINE]Process [err_code=0]     [polly::StateMachine::Process():/state-machine.cc:119]
+
+09/20/25 09:39:06.815 INFO [LOG]PollySessionGetResult ElapsedTime:205ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 09:39:06.816 INFO [STATE_MACHINE]Process req: 7 param:     [polly::StateMachine::Process():/state-machine.cc:117]
+
+09/20/25 09:39:06.816 INFO [STATE]StateScored     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:06.816 INFO [STATE]Go into StateEnd     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:06.816 INFO [STATE]StateEnd     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:06.816 INFO [DATA_RES]~DataRes     [polly::DataRes::~DataRes():/data-res.cc:26]
+
+09/20/25 09:39:06.816 INFO [DATA_NET_INFO]~DataNetInfo     [polly::DataNetInfo::~DataNetInfo():/data-net-info.cc:201]
+
+09/20/25 09:39:06.816 INFO [STATE]Go into StateStop     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:06.816 INFO [STATE_MACHINE]Process [err_code=0]     [polly::StateMachine::Process():/state-machine.cc:119]
+
+09/20/25 09:39:06.816 INFO [LOG]PollySessionEnd ElapsedTime:0ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 09:39:06.816 INFO [MODEL]~Model.     [polly::Model::~Model():/model.cc:31]
+
+09/20/25 09:39:06.820 INFO [LOG]PollyStop ElapsedTime:3ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 09:39:06.821 INFO [POLLY_LOG]~SharedParameters.     [polly::SharedParameters::~SharedParameters():/shared-parameters.cc:15]
+
+09/20/25 09:39:06.821 INFO [RESOURCE_MANAGER]~ResourceManager.     [polly::ResourceManager::~ResourceManager():/resource-manager.cc:38]
+
+09/20/25 09:39:06.829 INFO [CONFIGER]~Configer.     [polly::Configer::~Configer():/configer.cc:18]
+
+09/20/25 09:39:06.829 INFO [LOG]~Log.     [polly::Log::~Log():/log.cc:80]
+
+09/20/25 09:39:22.272 INFO [LOG]Open end. [err_code=0]      [polly::Log::Open():/log.cc:101]
+
+09/20/25 09:39:22.273 INFO [LOG]PollySetParam ElapsedTime:0ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 09:39:22.273 INFO [POLLY]PollySessionBegin. polly_id:8839000 params:parta     [PollySessionBegin():/polly.cc:134]
+
+09/20/25 09:39:22.273 INFO [MODEL]AutoSwitchingModel. type:1     [polly::Model::AutoSwitchModel():/model.cc:179]
+
+09/20/25 09:39:22.273 INFO [MODEL]SwitchModel. type:1     [polly::Model::SwitchModel():/model.cc:155]
+
+09/20/25 09:39:22.273 INFO [MODEL]No need to switch the model.     [polly::Model::SwitchModel():/model.cc:158]
+
+09/20/25 09:39:22.273 INFO [MODEL]AutoSwitchingModel end. [err_code=0]     [polly::Model::AutoSwitchModel():/model.cc:194]
+
+09/20/25 09:39:22.273 INFO [POLLY_LOG]SetParam key:model value:     [polly::SharedParameters::SetParam():/shared-parameters.cc:53]
+
+09/20/25 09:39:22.273 INFO [UTIL]GetTime start.     [polly::GetTime():/util.cc:527]
+
+09/20/25 09:39:22.273 INFO [UTIL]GetTime end.     [polly::GetTime():/util.cc:531]
+
+09/20/25 09:39:22.273 INFO [STATE_MACHINE]Process req: 0 param:parta     [polly::StateMachine::Process():/state-machine.cc:117]
+
+09/20/25 09:39:22.273 INFO [STATE]StateStop     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:22.273 INFO [STATE]Go into StateBegining     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:22.273 INFO [STATE]StateBegining     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:22.273 INFO [POLLY_LOG]BeginSetType     [polly::BeginSetType():/types.cc:1267]
+
+09/20/25 09:39:22.273 INFO [POLLY_LOG]BeginSetType [err_code=0]      [polly::BeginSetType():/types.cc:1279]
+
+09/20/25 09:39:22.273 INFO [STATE_MACHINE]GetDataRes     [polly::StateMachine::GetDataRes():/state-machine.cc:159]
+
+09/20/25 09:39:22.273 INFO [DATA_RES]DataRes end.     [polly::DataRes::DataRes():/data-res.cc:22]
+
+09/20/25 09:39:22.273 INFO [STATE_MACHINE]GetDataRes [err_code=0]      [polly::StateMachine::GetDataRes():/state-machine.cc:171]
+
+09/20/25 09:39:22.273 INFO [STATE_MACHINE]GetJson     [polly::StateMachine::GetJson():/state-machine.cc:224]
+
+09/20/25 09:39:22.273 INFO [STATE_MACHINE]GetJson [err_code=0]      [polly::StateMachine::GetJson():/state-machine.cc:236]
+
+09/20/25 09:39:22.273 INFO [STATE]Go into StateWaitData     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:22.273 INFO [STATE_MACHINE]Process [err_code=0]     [polly::StateMachine::Process():/state-machine.cc:119]
+
+09/20/25 09:39:22.273 INFO [POLLY]PollySessionBegin end. [err_code=0]     [PollySessionBegin():/polly.cc:178]
+
+09/20/25 09:39:22.273 INFO [LOG]PollySessionBegin ElapsedTime:0ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 09:39:22.273 INFO [POLLY_LOG]SetParam key:md5 value:1     [polly::SharedParameters::SetParam():/shared-parameters.cc:53]
+
+09/20/25 09:39:22.273 INFO [LOG]PollySessionSetParam ElapsedTime:0ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 09:39:22.273 INFO [POLLY_LOG]SetParam key:score_factor value:1.2     [polly::SharedParameters::SetParam():/shared-parameters.cc:53]
+
+09/20/25 09:39:22.273 INFO [LOG]PollySessionSetParam ElapsedTime:0ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 09:39:22.273 INFO [STATE_MACHINE]Process req: 1 param:netfile     [polly::StateMachine::Process():/state-machine.cc:117]
+
+09/20/25 09:39:22.273 INFO [STATE]StateWaitData     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:22.273 INFO [STATE]Go into StateDataInNet     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:22.273 INFO [STATE]StateDataInNet     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:22.273 INFO [POLLY_LOG]DataInNetSetType     [polly::DataInNetSetType():/types.cc:1284]
+
+09/20/25 09:39:22.273 INFO [POLLY_LOG]DataInNetSetType [err_code=0]      [polly::DataInNetSetType():/types.cc:1289]
+
+09/20/25 09:39:22.273 INFO [STATE_MACHINE]GetNetRecognizer     [polly::StateMachine::GetNetRecognizer():/state-machine.cc:138]
+
+09/20/25 09:39:22.273 INFO [POLLY_LOG]SetParam key:vad value:0     [polly::SharedParameters::SetParam():/shared-parameters.cc:53]
+
+09/20/25 09:39:22.273 INFO [POLLY_LOG]SetParam key:vad-type value:parta     [polly::SharedParameters::SetParam():/shared-parameters.cc:53]
+
+09/20/25 09:39:22.273 INFO [RECOGNIZER]Recognizer::Recognizer     [polly::Recognizer::Recognizer():/recognizer.cc:10]
+
+09/20/25 09:39:22.273 INFO [RECOGNIZER]DiyRecognizer::DiyRecognizer.     [polly::DiyRecognizer::DiyRecognizer():/diy-recognizer.cc:17]
+
+09/20/25 09:39:22.273 INFO [STATE_MACHINE]GetNetRecognizer [err_code=0]      [polly::StateMachine::GetNetRecognizer():/state-machine.cc:154]
+
+09/20/25 09:39:22.273 INFO [DATA_NET_INFO]DataNetInfo end.     [polly::DataNetInfo::DataNetInfo():/data-net-info.cc:197]
+
+09/20/25 09:39:22.273 INFO [DATA_NET_INFO]ReadNet params[netfile]      [polly::DataNetInfo::ReadNetInfo():/data-net-info.cc:295]
+
+09/20/25 09:39:22.273 INFO [DATA_NET_INFO]__ReadNetContent params[netfile]      [polly::DataNetInfo::__ReadNetContent():/data-net-info.cc:317]
+
+09/20/25 09:39:22.273 INFO [VOAS]LoadNet params[netfile]      [polly::Voas::LoadNet():/voas.cc:1212]
+
+09/20/25 09:39:22.273 INFO [VOAS]netfile[C:\up366ExamCache\books/AA3FD46D4D9C794AB43D998DB8E26479/AA3FD46D4D9C794AB43D998DB8E26479/../v1/pc/assets/net/test.net]      [polly::Voas::LoadNet():/voas.cc:1215]
+
+09/20/25 09:39:22.273 INFO [VOAS]LoadNetByFile     [polly::Voas::LoadNetByFile():/voas.cc:1174]
+
+09/20/25 09:39:22.273 INFO [VOAS]LoadNetByBinaryFile     [polly::Voas::LoadNetByBinaryFile():/voas.cc:1062]
+
+09/20/25 09:39:22.274 INFO [VOAS]Text(utf-8)[How do you do? How do you do?]     [polly::Voas::ToUtf8():/voas.cc:368]
+
+09/20/25 09:39:22.274 INFO [VOAS]LoadNetByBinaryFile [err_code=0]     [polly::Voas::LoadNetByBinaryFile():/voas.cc:1077]
+
+09/20/25 09:39:22.274 INFO [VOAS]LoadNetByFile [err_code=0]     [polly::Voas::LoadNetByFile():/voas.cc:1179]
+
+09/20/25 09:39:22.274 INFO [VOAS]LoadNet [err_code=0]     [polly::Voas::LoadNet():/voas.cc:1223]
+
+09/20/25 09:39:22.274 INFO [DATA_NET_INFO]Start to get confuse pron info     [polly::DataNetInfo::GetConfuseInfo():/data-net-info.cc:468]
+
+09/20/25 09:39:22.274 INFO [DATA_NET_INFO]0 words has confuse words     [polly::DataNetInfo::GetConfuseInfo():/data-net-info.cc:525]
+
+09/20/25 09:39:22.274 INFO [DATA_NET_INFO]ReadNet [err_code=0]      [polly::DataNetInfo::ReadNetInfo():/data-net-info.cc:312]
+
+09/20/25 09:39:22.274 INFO [STATE]Go into StateWaitData     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:22.274 INFO [STATE_MACHINE]Process [err_code=0]     [polly::StateMachine::Process():/state-machine.cc:119]
+
+09/20/25 09:39:22.274 INFO [LOG]PollySessionDataIn ElapsedTime:0ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 09:39:22.274 INFO [STATE_MACHINE]Process req: 4 param:wavfile     [polly::StateMachine::Process():/state-machine.cc:117]
+
+09/20/25 09:39:22.274 INFO [STATE]StateWaitData     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:22.274 INFO [STATE]Go into StateWaitWav     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:22.274 INFO [STATE]StateWaitWav     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:22.274 INFO [STATE]Go into StateDecoding     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:22.274 INFO [STATE]StateDecoding     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:22.274 INFO [RECOGNIZER]Recognizer::StreamDecode start.     [polly::Recognizer::StreamDecode():/recognizer.cc:18]
+
+09/20/25 09:39:22.274 INFO [RECOGNIZER]DiyRecognizer::BuildWfst.start.     [polly::DiyRecognizer::BuildWfst():/diy-recognizer.cc:25]
+
+09/20/25 09:39:22.274 INFO [WFST_BUILDER]WfstBuilder::WfstBuilder     [polly::WfstBuilder::WfstBuilder():/wfst-builder.cc:22]
+
+09/20/25 09:39:22.274 INFO [WFST_BUILDER]ReadAloudWfstBuilder:ReadAloudWfstBuilder     [polly::ReadAloudWfstBuilder::ReadAloudWfstBuilder():/wfst-builder.cc:260]
+
+09/20/25 09:39:22.274 INFO [WFST_BUILDER]ReadAloudWfstBuilder:Build     [polly::ReadAloudWfstBuilder::Build():/wfst-builder.cc:268]
+
+09/20/25 09:39:22.275 INFO [WFST_BUILDER]the file is not tochastic!     [polly::WfstStochastic():/wfst-builder.cc:74]
+
+09/20/25 09:39:22.277 INFO [WFST_BUILDER]the file is not tochastic!     [polly::WfstStochastic():/wfst-builder.cc:74]
+
+09/20/25 09:39:22.334 INFO [WFST_BUILDER]the file is not tochastic!     [polly::WfstStochastic():/wfst-builder.cc:74]
+
+09/20/25 09:39:22.336 INFO [WFST_BUILDER]ReadAloudWfstBuilder:Build end.     [polly::ReadAloudWfstBuilder::Build():/wfst-builder.cc:334]
+
+09/20/25 09:39:22.336 INFO [WFST_BUILDER]ReadAloudWfstBuilder:~ReadAloudWfstBuilder     [polly::ReadAloudWfstBuilder::~ReadAloudWfstBuilder():/wfst-builder.cc:264]
+
+09/20/25 09:39:22.336 INFO [WFST_BUILDER]WfstBuilder::~WfstBuilder     [polly::WfstBuilder::~WfstBuilder():/wfst-builder.cc:26]
+
+09/20/25 09:39:22.336 INFO [POLLY_LOG]DiyRecognizer::BuildWfst end. [err_code=0]     [polly::DiyRecognizer::BuildWfst():/diy-recognizer.cc:64]
+
+09/20/25 09:39:22.336 INFO [POLLY_LOG]DiyRecognizer::CreateDecoder start.     [polly::DiyRecognizer::CreateDecoder():/diy-recognizer.cc:69]
+
+09/20/25 09:39:22.336 INFO [DECODER]Decoder     [polly::Decoder::Decoder():/decoder.cc:37]
+
+09/20/25 09:39:22.336 INFO [DECODER]VadAcInit     [polly::Decoder::VadAcInit():/decoder.cc:327]
+
+09/20/25 09:39:22.336 WARNING Error, no surviving tokens: frame is -1     [kaldi::LatticeFasterOnlineDecoder::ProcessNonemitting():/lattice-faster-online-decoder.cc:999]
+
+09/20/25 09:39:22.336 INFO [DECODER]Decoder end!     [polly::Decoder::Decoder():/decoder.cc:86]
+
+09/20/25 09:39:22.336 INFO [POLLY_LOG]DiyRecognizer::CreateDecoder end.     [polly::DiyRecognizer::CreateDecoder():/diy-recognizer.cc:77]
+
+09/20/25 09:39:22.336 INFO [DECODER]SpeechIn params[wavfile] data_len[0]      [polly::Decoder::StreamDecode():/decoder.cc:118]
+
+09/20/25 09:39:22.336 INFO [POLLY_LOG]Parse: C:\up366ExamCache\users\EE5D1C72A4A8FEF4CAF833894B94E64C\26167784\record\\21-testRecord.wav     [polly::Riff::ParseWave():/riff.cc:8]
+
+09/20/25 09:39:22.337 INFO [POLLY_LOG]Parse end!     [polly::Riff::ParseWave():/riff.cc:104]
+
+09/20/25 09:39:22.637 INFO [DECODER]SpeechIn Success.     [polly::Decoder::StreamDecode():/decoder.cc:161]
+
+09/20/25 09:39:22.637 INFO [RECOGNIZER]Recognizer::StreamDecode end. [err_code=0]     [polly::Recognizer::StreamDecode():/recognizer.cc:32]
+
+09/20/25 09:39:22.637 INFO [STATE]Go into StateWaitWav     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:22.637 INFO [STATE_MACHINE]Process [err_code=0]     [polly::StateMachine::Process():/state-machine.cc:119]
+
+09/20/25 09:39:22.637 INFO [LOG]PollySessionSpeechIn ElapsedTime:362ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 09:39:22.637 INFO [STATE_MACHINE]Process req: 6 param:up366     [polly::StateMachine::Process():/state-machine.cc:117]
+
+09/20/25 09:39:22.637 INFO [STATE]StateWaitWav     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:22.637 INFO [STATE]Go into StateFinishDecode     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:22.637 INFO [STATE]StateFinishDecode     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:22.637 INFO [STATE_MACHINE]GetJson     [polly::StateMachine::GetJson():/state-machine.cc:224]
+
+09/20/25 09:39:22.637 INFO [STATE_MACHINE]GetJson [err_code=0]      [polly::StateMachine::GetJson():/state-machine.cc:236]
+
+09/20/25 09:39:22.637 INFO [RECOGNIZER]Recognizer::CompleteDecode start.     [polly::Recognizer::CompleteDecode():/recognizer.cc:37]
+
+09/20/25 09:39:22.637 INFO [DECODER]CompleteDecode     [polly::Decoder::CompleteDecode():/decoder.cc:183]
+
+09/20/25 09:39:22.637 INFO [DECODER]ComputeFinalMd5     [polly::Decoder::ComputeFinalMd5():/decoder.cc:475]
+
+09/20/25 09:39:22.661 INFO [DECODER]DecodePostProcessingA     [polly::Decoder::DecodePostProcessingA():/decoder.cc:376]
+
+09/20/25 09:39:22.661 INFO [DECODER]DecodePostProcessingA [err_code=0]      [polly::Decoder::DecodePostProcessingA():/decoder.cc:392]
+
+09/20/25 09:39:22.661 INFO [DECODER]CompleteDecode [err_code=0]      [polly::Decoder::CompleteDecode():/decoder.cc:274]
+
+09/20/25 09:39:22.661 INFO [RECOGNIZER]Recognizer::CompleteDecode [err_code=0]     [polly::Recognizer::CompleteDecode():/recognizer.cc:43]
+
+09/20/25 09:39:22.662 INFO [POLLY_LOG]DiyRecognizer::SetRecognition recognition.size(): 8     [polly::DiyRecognizer::SetRecognition():/diy-recognizer.cc:143]
+
+09/20/25 09:39:22.662 INFO [STATE]Go into StateDecoded     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:22.662 INFO [STATE]StateDecoded     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:22.662 INFO [STATE]Go into StateScoring     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:22.662 INFO [STATE]StateScoring     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:22.662 INFO [STATE_MACHINE]GetJson     [polly::StateMachine::GetJson():/state-machine.cc:224]
+
+09/20/25 09:39:22.662 INFO [STATE_MACHINE]GetJson [err_code=0]      [polly::StateMachine::GetJson():/state-machine.cc:236]
+
+09/20/25 09:39:22.662 INFO [STATE_MACHINE]GetScorer     [polly::StateMachine::GetScorer():/state-machine.cc:241]
+
+09/20/25 09:39:22.662 INFO [STATE_MACHINE]QuestionType : Sentence     [polly::StateMachine::GetScorer():/state-machine.cc:243]
+
+09/20/25 09:39:22.662 INFO [POLLY_LOG]Scorer     [polly::Scorer::Scorer():/scorer.cc:8]
+
+09/20/25 09:39:22.662 INFO [PA_SCORE_INTEG]PaScoreIntegration     [polly::PaScoreIntegration::PaScoreIntegration():/pa-score-integration.cc:20]
+
+09/20/25 09:39:22.662 INFO [SCORER]PaSentenceScorer     [polly::PaSentenceScorer::PaSentenceScorer():/pa-sentence-scorer.cc:16]
+
+09/20/25 09:39:22.662 INFO [STATE_MACHINE]GetScorer [err_code=0]      [polly::StateMachine::GetScorer():/state-machine.cc:379]
+
+09/20/25 09:39:22.662 INFO [POLLY_LOG]ReadJsonFile     [polly::ReadJsonFile():/json.cc:136]
+
+09/20/25 09:39:22.662 INFO [POLLY_LOG]model2/score/readaloud/score-basic-feature.json:FILE OK     [polly::ReadPollyFile():/util.cc:337]
+
+09/20/25 09:39:22.663 INFO [POLLY_LOG]ReadJsonFile end!     [polly::ReadJsonFile():/json.cc:151]
+
+09/20/25 09:39:22.663 INFO [SCORER]word-gop-mean[2.8]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:529]
+
+09/20/25 09:39:22.663 INFO [SCORER]word-gop-var[0.8]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:530]
+
+09/20/25 09:39:22.663 INFO [SCORER]word-weight[0]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:531]
+
+09/20/25 09:39:22.663 INFO [SCORER]score-factor[1.2]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:532]
+
+09/20/25 09:39:22.663 INFO [SCORER]svm-fluency[model2/score/readaloud/svm-fluency.model]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:533]
+
+09/20/25 09:39:22.663 INFO [SCORER]svm_accuracy_first[model2/score/readaloud/svm_accuracy_strict.model]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:534]
+
+09/20/25 09:39:22.663 INFO [SCORER]svm_accuracy_sencond[model2/score/readaloud/svm_accuracy_normal.model]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:535]
+
+09/20/25 09:39:22.663 INFO [SCORER]svm_accuracy_third[model2/score/readaloud/svm_accuracy_lenient.model]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:536]
+
+09/20/25 09:39:22.663 INFO [SCORER]score-basic-feature[model2/score/readaloud/score-basic-feature.json]     [polly::PaSentenceScorer::ReadConfigFile():/pa-sentence-scorer.cc:537]
+
+09/20/25 09:39:22.663 INFO [STATE]Error : StateScoring path_recognizer failed.     [polly::StateScoring::Process():/state.cc:1225]
+
+09/20/25 09:39:22.663 INFO [STATE]Error : StateScoring asr_recognizer failed.     [polly::StateScoring::Process():/state.cc:1231]
+
+09/20/25 09:39:22.663 INFO [SCORER]Multi Pass Scoring     [polly::PaSentenceScorer::Scoring():/pa-sentence-scorer.cc:566]
+
+09/20/25 09:39:22.663 INFO [DATA_UTIL]ProcessedDecoderData begin.     [polly::ProcessedDecoderData():/data-util.cc:16]
+
+09/20/25 09:39:22.663 INFO [DATA_UTIL]temp_tag_processed_decoder_data.iVec2_phone_split.size = 19     [polly::ProcessedDecoderData():/data-util.cc:37]
+
+09/20/25 09:39:22.663 INFO [DATA_UTIL]word_ids.size = 8, temp_tag_processed_decoder_data.iVec2_word_split.size = 8 DecoderData.recognition.size(): 8     [polly::ProcessedDecoderData():/data-util.cc:38]
+
+09/20/25 09:39:22.663 INFO [DATA_UTIL]temp_tag_processed_decoder_data.iVec_each_sentence_wordnum.size = 1     [polly::ProcessedDecoderData():/data-util.cc:140]
+
+09/20/25 09:39:22.663 INFO [DATA_UTIL]ProcessedDecoderData end.     [polly::ProcessedDecoderData():/data-util.cc:143]
+
+09/20/25 09:39:22.663 INFO [DATA_UTIL]ProcessedDecoderData begin.     [polly::ProcessedDecoderData():/data-util.cc:16]
+
+09/20/25 09:39:22.663 INFO [DATA_UTIL]temp_tag_processed_decoder_data.iVec2_phone_split.size = 0     [polly::ProcessedDecoderData():/data-util.cc:37]
+
+09/20/25 09:39:22.663 INFO [DATA_UTIL]word_ids.size = 0, temp_tag_processed_decoder_data.iVec2_word_split.size = 0 DecoderData.recognition.size(): 0     [polly::ProcessedDecoderData():/data-util.cc:38]
+
+09/20/25 09:39:22.663 INFO [DATA_UTIL]temp_tag_processed_decoder_data.iVec_each_sentence_wordnum.size = 0     [polly::ProcessedDecoderData():/data-util.cc:140]
+
+09/20/25 09:39:22.663 INFO [DATA_UTIL]ProcessedDecoderData end.     [polly::ProcessedDecoderData():/data-util.cc:143]
+
+09/20/25 09:39:22.663 INFO [SCORER]PaSentenceScorer::SetJsonValue [err_code=0]     [polly::PaSentenceScorer::__SetData():/pa-sentence-scorer.cc:560]
+
+09/20/25 09:39:22.663 INFO [SCORER]Scoring     [polly::PaScoreIntegration::OnePassScoring():/pa-score-integration.cc:80]
+
+09/20/25 09:39:22.663 INFO [PA_SCORE_INTEG][DoPreprocess] begin.     [polly::PaScoreIntegration::DoPreprocess():/pa-score-integration.cc:177]
+
+09/20/25 09:39:22.663 INFO [PA_SCORE_INTEG]__BasePreprocess begin.     [polly::PaScoreIntegration::__BasePreprocess():/pa-score-integration.cc:335]
+
+09/20/25 09:39:22.663 INFO [PA_SCORE_INTEG]__BasePreprocess [err_code=0]     [polly::PaScoreIntegration::__BasePreprocess():/pa-score-integration.cc:486]
+
+09/20/25 09:39:22.663 INFO [PA_SCORE_INTEG]__BasePreprocess end.     [polly::PaScoreIntegration::__BasePreprocess():/pa-score-integration.cc:487]
+
+09/20/25 09:39:22.663 INFO [PA_SCORE_INTEG]JudgmnetRepeated begin.     [polly::PaScoreIntegration::__JudgmentRepeated():/pa-score-integration.cc:494]
+
+09/20/25 09:39:22.663 INFO [PA_SCORE_INTEG]JudgmnetRepeated end!     [polly::PaScoreIntegration::__JudgmentRepeated():/pa-score-integration.cc:544]
+
+09/20/25 09:39:22.663 INFO [PA_SCORE_INTEG]__MisPronDet begin!     [polly::PaScoreIntegration::__MisPronDet():/pa-score-integration.cc:657]
+
+09/20/25 09:39:22.663 INFO [PA_SCORE_INTEG]__DealOverShortRec begin!     [polly::PaScoreIntegration::__DealOverShortRec():/pa-score-integration.cc:549]
+
+09/20/25 09:39:22.664 INFO [PA_SCORE_INTEG]__DealOverShortRec end!     [polly::PaScoreIntegration::__DealOverShortRec():/pa-score-integration.cc:652]
+
+09/20/25 09:39:22.664 INFO [PA_SCORE_INTEG]__MisPronDet end!     [polly::PaScoreIntegration::__MisPronDet():/pa-score-integration.cc:887]
+
+09/20/25 09:39:22.664 INFO [PA_SCORE_INTEG]__DecodeSilInfo begin!     [polly::PaScoreIntegration::__DecodeSilInfo():/pa-score-integration.cc:893]
+
+09/20/25 09:39:22.664 INFO [PA_SCORE_INTEG]__DecodeSilInfo end!     [polly::PaScoreIntegration::__DecodeSilInfo():/pa-score-integration.cc:945]
+
+09/20/25 09:39:22.664 INFO [PA_SCORE_INTEG][DoPreprocess] end.     [polly::PaScoreIntegration::DoPreprocess():/pa-score-integration.cc:215]
+
+09/20/25 09:39:22.664 INFO [PA_SCORE_INTEG]ComputePhoneInfo begin.     [polly::PaScoreIntegration::ComputePhoneInfo():/pa-score-integration.cc:1165]
+
+09/20/25 09:39:22.664 INFO [PA_SCORE_INTEG]__PhoneScoreInfo begin.     [polly::PaScoreIntegration::__PhoneScoreInfo():/pa-score-integration.cc:951]
+
+09/20/25 09:39:22.664 INFO [PA_SCORE_INTEG]__PhoneScoreInfo end.     [polly::PaScoreIntegration::__PhoneScoreInfo():/pa-score-integration.cc:1001]
+
+09/20/25 09:39:22.664 INFO [PA_SCORE_INTEG]__PhoneHundredScore begin.     [polly::PaScoreIntegration::__PhoneHundredScore():/pa-score-integration.cc:1007]
+
+09/20/25 09:39:22.664 INFO [PA_SCORE_INTEG]__PhoneHundredScore end.     [polly::PaScoreIntegration::__PhoneHundredScore():/pa-score-integration.cc:1063]
+
+09/20/25 09:39:22.664 INFO [PA_SCORE_INTEG]__PhoneIpaInfo begin.     [polly::PaScoreIntegration::__PhoneIpaInfo():/pa-score-integration.cc:1069]
+
+09/20/25 09:39:22.664 INFO [PA_SCORE_INTEG]__PhoneIpaInfo end.     [polly::PaScoreIntegration::__PhoneIpaInfo():/pa-score-integration.cc:1159]
+
+09/20/25 09:39:22.664 INFO [PA_SCORE_INTEG]ComputePhoneInfo end.     [polly::PaScoreIntegration::ComputePhoneInfo():/pa-score-integration.cc:1182]
+
+09/20/25 09:39:22.664 INFO [PA_SCORE_INTEG]ComputeWordInfo begin.     [polly::PaScoreIntegration::ComputeWordInfo():/pa-score-integration.cc:1188]
+
+09/20/25 09:39:22.664 INFO [PA_SCORE_INTEG]ComputeWordInfo end.     [polly::PaScoreIntegration::ComputeWordInfo():/pa-score-integration.cc:1273]
+
+09/20/25 09:39:22.664 INFO [PA_SCORE_INTEG]ComputeSentenceScore start.     [polly::PaScoreIntegration::ComputeSentenceScore():/pa-score-integration.cc:222]
+
+09/20/25 09:39:22.664 INFO [PA_SCORE_INTEG]__ExtractSentenceFeature begin.     [polly::PaScoreIntegration::__ExtractSentenceFeature():/pa-score-integration.cc:2345]
+
+09/20/25 09:39:22.664 INFO [PA_SCORE_INTEG]__Feature_Sentence_Rejection begin.     [polly::PaScoreIntegration::__Feature_Sentence_Rejection():/pa-score-integration.cc:1279]
+
+09/20/25 09:39:22.664 INFO [PA_SCORE_INTEG]__Feature_Sentence_Rejection end.     [polly::PaScoreIntegration::__Feature_Sentence_Rejection():/pa-score-integration.cc:1301]
+
+09/20/25 09:39:22.664 INFO [PA_SCORE_INTEG]__Feature_Sentence_Weight begin.     [polly::PaScoreIntegration::__Feature_Sentence_Weight():/pa-score-integration.cc:1313]
+
+09/20/25 09:39:22.664 INFO [PA_SCORE_INTEG]__Feature_Sentence_Weight end.     [polly::PaScoreIntegration::__Feature_Sentence_Weight():/pa-score-integration.cc:1348]
+
+09/20/25 09:39:22.664 INFO [PA_SCORE_INTEG]__Feature_Sentence_Speed begin.     [polly::PaScoreIntegration::__Feature_Sentence_Speed():/pa-score-integration.cc:1419]
+
+09/20/25 09:39:22.664 WARNING [PA_SCORE_INTEG]There is no punctuation_index, The default value is used!!!     [polly::PaScoreIntegration::__Feature_Sentence_Speed():/pa-score-integration.cc:1456]
+
+09/20/25 09:39:22.664 INFO [PA_SCORE_INTEG]__Feature_Sentence_Speed end.     [polly::PaScoreIntegration::__Feature_Sentence_Speed():/pa-score-integration.cc:1583]
+
+09/20/25 09:39:22.664 INFO [PA_SCORE_INTEG]__Feature_Sentence_Duration begin.     [polly::PaScoreIntegration::__Feature_Sentence_Duration():/pa-score-integration.cc:1589]
+
+09/20/25 09:39:22.664 INFO [PA_SCORE_INTEG]__Feature_Sentence_Duration end.     [polly::PaScoreIntegration::__Feature_Sentence_Duration():/pa-score-integration.cc:1607]
+
+09/20/25 09:39:22.664 INFO [PA_SCORE_INTEG]__Feature_Sentence_Accuracy begin.     [polly::PaScoreIntegration::__Feature_Sentence_Accuracy():/pa-score-integration.cc:1613]
+
+09/20/25 09:39:22.664 INFO [LIBSVM]svm_load_model_xor begin.     [svm_load_model_xor():/libsvm.cc:629]
+
+09/20/25 09:39:22.673 INFO [POLLY_LOG]model2/score/readaloud/svm_accuracy_normal.model:FILE OK     [polly::ReadPollyFile():/util.cc:337]
+
+09/20/25 09:39:22.835 INFO [LIBSVM]svm_load_model_xor end.     [svm_load_model_xor():/libsvm.cc:858]
+
+09/20/25 09:39:22.836 INFO [PA_SCORE_INTEG]__Feature_Sentence_Accuracy end.     [polly::PaScoreIntegration::__Feature_Sentence_Accuracy():/pa-score-integration.cc:2106]
+
+09/20/25 09:39:22.837 INFO [PA_SCORE_INTEG]__Feature_Sentence_Fluency begin.     [polly::PaScoreIntegration::__Feature_Sentence_Fluency():/pa-score-integration.cc:2293]
+
+09/20/25 09:39:22.837 INFO [PA_SCORE_INTEG]__Default_Feature_Sentence_Fluency begin.     [polly::PaScoreIntegration::__Default_Feature_Sentence_Fluency():/pa-score-integration.cc:2122]
+
+09/20/25 09:39:22.837 WARNING [PA_SCORE_INTEG]the sentence index:0has no punctuation_index, The default value is used!!!     [polly::PaScoreIntegration::__Default_Feature_Sentence_Fluency():/pa-score-integration.cc:2139]
+
+09/20/25 09:39:22.837 INFO [LIBSVM]svm_load_model_xor begin.     [svm_load_model_xor():/libsvm.cc:629]
+
+09/20/25 09:39:22.837 INFO [POLLY_LOG]model2/score/readaloud/svm-fluency.model:FILE OK     [polly::ReadPollyFile():/util.cc:337]
+
+09/20/25 09:39:22.848 INFO [LIBSVM]svm_load_model_xor end.     [svm_load_model_xor():/libsvm.cc:858]
+
+09/20/25 09:39:22.848 INFO [PA_SCORE_INTEG]__Default_Feature_Sentence_Fluency end.     [polly::PaScoreIntegration::__Default_Feature_Sentence_Fluency():/pa-score-integration.cc:2287]
+
+09/20/25 09:39:22.848 INFO [PA_SCORE_INTEG]__Feature_Sentence_Fluency end.     [polly::PaScoreIntegration::__Feature_Sentence_Fluency():/pa-score-integration.cc:2299]
+
+09/20/25 09:39:22.848 INFO [PA_SCORE_INTEG]__Feature_Sentence_Completion begin.     [polly::PaScoreIntegration::__Feature_Sentence_Completion():/pa-score-integration.cc:2305]
+
+09/20/25 09:39:22.848 INFO [PA_SCORE_INTEG]__Feature_Sentence_Completion end.     [polly::PaScoreIntegration::__Feature_Sentence_Completion():/pa-score-integration.cc:2339]
+
+09/20/25 09:39:22.848 INFO [PA_SCORE_INTEG]__ExtractSentenceFeature end.     [polly::PaScoreIntegration::__ExtractSentenceFeature():/pa-score-integration.cc:2389]
+
+09/20/25 09:39:22.848 INFO [PA_SCORE_INTEG]ComputeSentenceScore end.     [polly::PaScoreIntegration::ComputeSentenceScore():/pa-score-integration.cc:277]
+
+09/20/25 09:39:22.848 INFO [PA_SCORE_INTEG]ComputeParagraphScore start.     [polly::PaScoreIntegration::ComputeParagraphScore():/pa-score-integration.cc:284]
+
+09/20/25 09:39:22.848 INFO [PA_SCORE_INTEG]__ExtractParagraphFeature begin.     [polly::PaScoreIntegration::__ExtractParagraphFeature():/pa-score-integration.cc:2395]
+
+09/20/25 09:39:22.848 INFO [PA_SCORE_INTEG]__ExtractParagraphFeature end.     [polly::PaScoreIntegration::__ExtractParagraphFeature():/pa-score-integration.cc:2464]
+
+09/20/25 09:39:22.848 INFO [PA_SCORE_INTEG]ComputeParagraphScore end.     [polly::PaScoreIntegration::ComputeParagraphScore():/pa-score-integration.cc:317]
+
+09/20/25 09:39:22.848 INFO [PA_SCORE_INTEG]GetResult end.     [polly::PaScoreIntegration::GetResult():/pa-score-integration.cc:322]
+
+09/20/25 09:39:22.848 INFO [PA_SCORE_INTEG]__SetOutData begin.     [polly::PaScoreIntegration::__SetOutData():/pa-score-integration.cc:2602]
+
+09/20/25 09:39:22.848 INFO [PA_DATA]SetSentsInfo begin.     [polly::SetSentsInfo():/pa-data.cc:160]
+
+09/20/25 09:39:22.848 INFO [PA_DATA]SetWordsInfo begin.     [polly::SetWordsInfo():/pa-data.cc:258]
+
+09/20/25 09:39:22.848 INFO [PA_DATA]SetPhonesInfo begin.     [polly::SetPhonesInfo():/pa-data.cc:336]
+
+09/20/25 09:39:22.848 INFO [PA_DATA]SetPhonesInfo end.     [polly::SetPhonesInfo():/pa-data.cc:412]
+
+09/20/25 09:39:22.849 INFO [PA_DATA]SetPhonesInfo begin.     [polly::SetPhonesInfo():/pa-data.cc:336]
+
+09/20/25 09:39:22.849 INFO [PA_DATA]SetPhonesInfo end.     [polly::SetPhonesInfo():/pa-data.cc:412]
+
+09/20/25 09:39:22.849 INFO [PA_DATA]SetPhonesInfo begin.     [polly::SetPhonesInfo():/pa-data.cc:336]
+
+09/20/25 09:39:22.849 INFO [PA_DATA]SetPhonesInfo end.     [polly::SetPhonesInfo():/pa-data.cc:412]
+
+09/20/25 09:39:22.849 INFO [PA_DATA]SetPhonesInfo begin.     [polly::SetPhonesInfo():/pa-data.cc:336]
+
+09/20/25 09:39:22.849 INFO [PA_DATA]SetPhonesInfo end.     [polly::SetPhonesInfo():/pa-data.cc:412]
+
+09/20/25 09:39:22.849 INFO [PA_DATA]SetPhonesInfo begin.     [polly::SetPhonesInfo():/pa-data.cc:336]
+
+09/20/25 09:39:22.849 INFO [PA_DATA]SetPhonesInfo end.     [polly::SetPhonesInfo():/pa-data.cc:412]
+
+09/20/25 09:39:22.849 INFO [PA_DATA]SetPhonesInfo begin.     [polly::SetPhonesInfo():/pa-data.cc:336]
+
+09/20/25 09:39:22.849 INFO [PA_DATA]SetPhonesInfo end.     [polly::SetPhonesInfo():/pa-data.cc:412]
+
+09/20/25 09:39:22.849 INFO [PA_DATA]SetPhonesInfo begin.     [polly::SetPhonesInfo():/pa-data.cc:336]
+
+09/20/25 09:39:22.849 INFO [PA_DATA]SetPhonesInfo end.     [polly::SetPhonesInfo():/pa-data.cc:412]
+
+09/20/25 09:39:22.849 INFO [PA_DATA]SetPhonesInfo begin.     [polly::SetPhonesInfo():/pa-data.cc:336]
+
+09/20/25 09:39:22.849 INFO [PA_DATA]SetPhonesInfo end.     [polly::SetPhonesInfo():/pa-data.cc:412]
+
+09/20/25 09:39:22.849 INFO [PA_DATA]SetWordsInfo end.     [polly::SetWordsInfo():/pa-data.cc:331]
+
+09/20/25 09:39:22.849 INFO [PA_DATA]SetMisInfo begin.     [polly::SetMisInfo():/pa-data.cc:715]
+
+09/20/25 09:39:22.849 WARNING [PA_DATA]There is no punctuation_index, The default value is used!!!     [polly::SetMisInfo():/pa-data.cc:871]
+
+09/20/25 09:39:22.849 WARNING [PA_DATA]There is no punctuation_index, The default value is used!!!     [polly::SetMisInfo():/pa-data.cc:871]
+
+09/20/25 09:39:22.849 WARNING [PA_DATA]There is no punctuation_index, The default value is used!!!     [polly::SetMisInfo():/pa-data.cc:871]
+
+09/20/25 09:39:22.849 WARNING [PA_DATA]There is no punctuation_index, The default value is used!!!     [polly::SetMisInfo():/pa-data.cc:871]
+
+09/20/25 09:39:22.849 WARNING [PA_DATA]There is no punctuation_index, The default value is used!!!     [polly::SetMisInfo():/pa-data.cc:871]
+
+09/20/25 09:39:22.849 WARNING [PA_DATA]There is no punctuation_index, The default value is used!!!     [polly::SetMisInfo():/pa-data.cc:871]
+
+09/20/25 09:39:22.849 WARNING [PA_DATA]There is no punctuation_index, The default value is used!!!     [polly::SetMisInfo():/pa-data.cc:871]
+
+09/20/25 09:39:22.849 WARNING [PA_DATA]There is no punctuation_index, The default value is used!!!     [polly::SetMisInfo():/pa-data.cc:871]
+
+09/20/25 09:39:22.849 INFO [PA_DATA]SetMisInfo end.     [polly::SetMisInfo():/pa-data.cc:904]
+
+09/20/25 09:39:22.849 INFO [PA_DATA]SetSentsInfo end.     [polly::SetSentsInfo():/pa-data.cc:245]
+
+09/20/25 09:39:22.849 INFO [PA_SCORE_INTEG]__SetOutData end.     [polly::PaScoreIntegration::__SetOutData():/pa-score-integration.cc:2701]
+
+09/20/25 09:39:22.849 INFO [PA_SCORE_INTEG]GetResult end.     [polly::PaScoreIntegration::GetResult():/pa-score-integration.cc:328]
+
+09/20/25 09:39:22.849 INFO [PA_SCORE_INTEG][GetBestPass] begin.     [polly::PaScoreIntegration::GetBestPass():/pa-score-integration.cc:144]
+
+09/20/25 09:39:22.849 INFO [PA_SCORE_INTEG]there is only one pass.     [polly::PaScoreIntegration::GetBestPass():/pa-score-integration.cc:146]
+
+09/20/25 09:39:22.849 INFO [SCORER]Multi Pass Scoring end !!     [polly::PaSentenceScorer::Scoring():/pa-sentence-scorer.cc:606]
+
+09/20/25 09:39:22.849 INFO [STATE_MACHINE]GetJson     [polly::StateMachine::GetJson():/state-machine.cc:224]
+
+09/20/25 09:39:22.849 INFO [STATE_MACHINE]GetJson [err_code=0]      [polly::StateMachine::GetJson():/state-machine.cc:236]
+
+09/20/25 09:39:22.849 INFO [SCORER]GetJson     [polly::Scorer::GetJson():/scorer.cc:16]
+
+09/20/25 09:39:22.849 INFO [SCORER]GetBasicJson     [polly::PaSentenceScorer::GetBasicJson():/pa-sentence-scorer.cc:615]
+
+09/20/25 09:39:22.849 INFO [PA_DATA]StructToJson begin.     [polly::StructToJson():/pa-data.cc:935]
+
+09/20/25 09:39:22.849 INFO [PA_DATA]StructToJson end.     [polly::StructToJson():/pa-data.cc:1056]
+
+09/20/25 09:39:22.849 INFO [SCORER]GetBasicJson end!     [polly::PaSentenceScorer::GetBasicJson():/pa-sentence-scorer.cc:618]
+
+09/20/25 09:39:22.849 INFO [SCORER]GetJson error-code:0     [polly::Scorer::GetJson():/scorer.cc:29]
+
+09/20/25 09:39:22.849 INFO [SCORER]~PaSentenceScorer     [polly::PaSentenceScorer::~PaSentenceScorer():/pa-sentence-scorer.cc:26]
+
+09/20/25 09:39:22.849 INFO [PA_SCORE_INTEG]~PaScoreIntegration     [polly::PaScoreIntegration::~PaScoreIntegration():/pa-score-integration.cc:23]
+
+09/20/25 09:39:22.849 INFO [POLLY_LOG]~ScoreInteration     [polly::ScoreIntegration::~ScoreIntegration():/score-integration.cc:9]
+
+09/20/25 09:39:22.849 INFO [POLLY_LOG]~Scorer     [polly::Scorer::~Scorer():/scorer.cc:12]
+
+09/20/25 09:39:22.849 INFO [RECOGNIZER]DiyRecognizer::~DiyRecognizer.     [polly::DiyRecognizer::~DiyRecognizer():/diy-recognizer.cc:21]
+
+09/20/25 09:39:22.849 INFO [RECOGNIZER]Recognizer::~Recognizer     [polly::Recognizer::~Recognizer():/recognizer.cc:14]
+
+09/20/25 09:39:22.849 INFO [DECODER]~Decoder     [polly::Decoder::~Decoder():/decoder.cc:91]
+
+09/20/25 09:39:22.851 INFO [STATE]Go into StateScored     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:22.851 INFO [STATE]StateScored     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:22.851 INFO [STATE]Go into StateGetScore     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:22.851 INFO [STATE]StateGetScore     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:22.851 INFO [STATE_MACHINE]GetJson     [polly::StateMachine::GetJson():/state-machine.cc:224]
+
+09/20/25 09:39:22.851 INFO [STATE_MACHINE]GetJson [err_code=0]      [polly::StateMachine::GetJson():/state-machine.cc:236]
+
+09/20/25 09:39:22.851 INFO [POLLY_LOG]SetParam key:result value:{
+    "engine_type": "PART_A",
+    "version": "4.3.1",
+    "score_type": "Sentence",
+    "MD5": "27fe25ee7aa05613522cc920d1b90296",
+    "score": 83.95,
+    "pronounce": 86.51,
+    "completion": 100.0,
+    "fluency": 73.72,
+    "selfcorrect": 0,
+    "rhythm": 73.72,
+    "speed": 0.0,
+    "audio_content": 0,
+    "repeated_content": 0,
+    "repeated_num": 1,
+    "repeated_choose_id": 0,
+    "score_level_type": 2,
+    "score_factor": 1.2,
+    "isReject": 0,
+    "abnormal": false,
+    "sil_num": 1,
+    "sil_len": 9,
+    "audio_quality": 1,
+    "exam_check": 0,
+    "exam_check_switch": 0,
+    "wav_duration": 5.05,
+    "volume": "normal",
+    "volume_size": -1.0,
+    "asr_recognition": "",
+    "net_recognition": "How do you do How do you do",
+    "sentences": [
+        {
+            "score": 83.95,
+            "isReject": 0,
+            "speed": 90.0,
+            "pronounce": 86.51,
+            "completion": 100.0,
+            "fluency": 73.72,
+            "selfcorrect": 0,
+            "sent_start": 0.81,
+            "sent_end": 3.21,
+            "sent_longsil_num": 0,
+            "text": "How do you do? How do you do?",
+            "words": [
+                {
+                    "content": "How",
+                    "score": 88.88,
+                    "pronounce": 88.88,
+                    "start": 0,
+                    "length": 3,
+                    "pho": [
+                        {
+                            "phone_ipa": "h",
+                            "phone_id": 536870927,
+                            "phone_score": 87.96,
+                            "phone_start": 27,
+                            "phone_end": 32
+                        },
+                        {
+                            "phone_ipa": "aʊ",
+                            "phone_id": 268435471,
+                            "phone_score": 89.8,
+                            "phone_start": 32,
+                            "phone_end": 38
+                        }
+                    ]
+                },
+                {
+                    "content": "do",
+                    "score": 91.81,
+                    "pronounce": 91.81,
+                    "start": 4,
+                    "length": 2,
+                    "pho": [
+                        {
+                            "phone_ipa": "d",
+                            "phone_id": 536870915,
+                            "phone_score": 87.82,
+                            "phone_start": 38,
+                            "phone_end": 42
+                        },
+                        {
+                            "phone_ipa": "uː",
+                            "phone_id": 268435465,
+                            "phone_score": 95.81,
+                            "phone_start": 42,
+                            "phone_end": 44
+                        }
+                    ]
+                },
+                {
+                    "content": "you",
+                    "score": 88.96,
+                    "pronounce": 88.96,
+                    "start": 7,
+                    "length": 3,
+                    "pho": [
+                        {
+                            "phone_ipa": "j",
+                            "phone_id": 536870938,
+                            "phone_score": 93.3,
+                            "phone_start": 44,
+                            "phone_end": 47
+                        },
+                        {
+                            "phone_ipa": "ə",
+                            "phone_id": 268435466,
+                            "phone_score": 84.62,
+                            "phone_start": 47,
+                            "phone_end": 49
+                        }
+                    ]
+                },
+                {
+                    "content": "do",
+                    "score": 82.58,
+                    "pronounce": 82.58,
+                    "start": 11,
+                    "length": 2,
+                    "pho": [
+                        {
+                            "phone_ipa": "d",
+                            "phone_id": 536870915,
+                            "phone_score": 87.84,
+                            "phone_start": 49,
+                            "phone_end": 52
+                        },
+                        {
+                            "phone_ipa": "uː",
+                            "phone_id": 268435465,
+                            "phone_score": 77.32,
+                            "phone_start": 52,
+                            "phone_end": 67
+                        }
+                    ]
+                },
+                {
+                    "content": "How",
+                    "score": 85.0,
+                    "pronounce": 85.0,
+                    "start": 15,
+                    "length": 3,
+                    "pho": [
+                        {
+                            "phone_ipa": "h",
+                            "phone_id": 536870927,
+                            "phone_score": 85.62,
+                            "phone_start": 76,
+                            "phone_end": 79
+                        },
+                        {
+                            "phone_ipa": "aʊ",
+                            "phone_id": 268435471,
+                            "phone_score": 84.38,
+                            "phone_start": 79,
+                            "phone_end": 83
+                        }
+                    ]
+                },
+                {
+                    "content": "do",
+                    "score": 93.17,
+                    "pronounce": 93.17,
+                    "start": 19,
+                    "length": 2,
+                    "pho": [
+                        {
+                            "phone_ipa": "d",
+                            "phone_id": 536870915,
+                            "phone_score": 87.87,
+                            "phone_start": 83,
+                            "phone_end": 87
+                        },
+                        {
+                            "phone_ipa": "uː",
+                            "phone_id": 268435465,
+                            "phone_score": 98.46,
+                            "phone_start": 87,
+                            "phone_end": 89
+                        }
+                    ]
+                },
+                {
+                    "content": "you",
+                    "score": 82.45,
+                    "pronounce": 82.45,
+                    "start": 22,
+                    "length": 3,
+                    "pho": [
+                        {
+                            "phone_ipa": "j",
+                            "phone_id": 536870938,
+                            "phone_score": 75.24,
+                            "phone_start": 89,
+                            "phone_end": 91
+                        },
+                        {
+                            "phone_ipa": "ə",
+                            "phone_id": 268435466,
+                            "phone_score": 89.66,
+                            "phone_start": 91,
+                            "phone_end": 94
+                        }
+                    ]
+                },
+                {
+                    "content": "do",
+                    "score": 78.6,
+                    "pronounce": 78.6,
+                    "start": 26,
+                    "length": 2,
+                    "pho": [
+                        {
+                            "phone_ipa": "d",
+                            "phone_id": 536870915,
+                            "phone_score": 80.43,
+                            "phone_start": 94,
+                            "phone_end": 96
+                        },
+                        {
+                            "phone_ipa": "uː",
+                            "phone_id": 268435465,
+                            "phone_score": 76.77,
+                            "phone_start": 96,
+                            "phone_end": 108
+                        }
+                    ]
+                }
+            ],
+            "readaloud_content": [
+                {
+                    "content": "How",
+                    "FA_result": "How",
+                    "error_type": "correct",
+                    "word_start": 0.81,
+                    "word_end": 1.11,
+                    "selfcorrect": 0
+                },
+                {
+                    "content": "do",
+                    "FA_result": "do",
+                    "error_type": "correct",
+                    "word_start": 1.13,
+                    "word_end": 1.28,
+                    "selfcorrect": 0
+                },
+                {
+                    "content": "you",
+                    "FA_result": "you",
+                    "error_type": "correct",
+                    "word_start": 1.32,
+                    "word_end": 1.44,
+                    "selfcorrect": 0
+                },
+                {
+                    "content": "do",
+                    "FA_result": "do",
+                    "error_type": "correct",
+                    "word_start": 1.47,
+                    "word_end": 1.98,
+                    "selfcorrect": 0
+                },
+                {
+                    "content": "How",
+                    "FA_result": "How",
+                    "error_type": "correct",
+                    "word_start": 2.27,
+                    "word_end": 2.46,
+                    "selfcorrect": 0
+                },
+                {
+                    "content": "do",
+                    "FA_result": "do",
+                    "error_type": "correct",
+                    "word_start": 2.49,
+                    "word_end": 2.64,
+                    "selfcorrect": 0
+                },
+                {
+                    "content": "you",
+                    "FA_result": "you",
+                    "error_type": "correct",
+                    "word_start": 2.67,
+                    "word_end": 2.78,
+                    "selfcorrect": 0
+                },
+                {
+                    "content": "do",
+                    "FA_result": "do",
+                    "error_type": "correct",
+                    "word_start": 2.81,
+                    "word_end": 3.21,
+                    "selfcorrect": 0
+                }
+            ]
+        }
+    ],
+    "decoding_type": "FA",
+    "take_time": 0.57,
+    "real_time_rate": 0.11,
+    "execution_time": "2025-09-20 09:39:22",
+    "wav_data_path": "UQzpcdXAzNjZFeGFtQ2FjaGVcdXNlcnNcRUU1RDFDNzJBNEE4RkVGNENBRjgzMzg5NEI5NEU2NENcMjYxNjc3ODRccmVjb3JkXFwyMS10ZXN0UmVjb3JkLndhdg==",
+    "wav_data_type": "FileData",
+    "net_data_path": [
+        "UQzpcdXAzNjZFeGFtQ2FjaGVcYm9va3MvQUEzRkQ0NkQ0RDlDNzk0QUI0M0Q5OThEQjhFMjY0NzkvQUEzRkQ0NkQ0RDlDNzk0QUI0M0Q5OThEQjhFMjY0NzkvLi4vdjEvcGMvYXNzZXRzL25ldC90ZXN0Lm5ldA=="
+    ],
+    "low_precision": 0
+}     [polly::SharedParameters::SetParam():/shared-parameters.cc:53]
+
+09/20/25 09:39:22.851 INFO [STATE]Go into StateScored     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:22.851 INFO [STATE_MACHINE]Process [err_code=0]     [polly::StateMachine::Process():/state-machine.cc:119]
+
+09/20/25 09:39:22.851 INFO [LOG]PollySessionGetResult ElapsedTime:214ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 09:39:22.852 INFO [STATE_MACHINE]Process req: 7 param:     [polly::StateMachine::Process():/state-machine.cc:117]
+
+09/20/25 09:39:22.852 INFO [STATE]StateScored     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:22.852 INFO [STATE]Go into StateEnd     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:22.852 INFO [STATE]StateEnd     [polly::State::SetCurentState():/state.cc:34]
+
+09/20/25 09:39:22.852 INFO [DATA_RES]~DataRes     [polly::DataRes::~DataRes():/data-res.cc:26]
+
+09/20/25 09:39:22.852 INFO [DATA_NET_INFO]~DataNetInfo     [polly::DataNetInfo::~DataNetInfo():/data-net-info.cc:201]
+
+09/20/25 09:39:22.853 INFO [STATE]Go into StateStop     [polly::State::SetNextState():/state.cc:48]
+
+09/20/25 09:39:22.853 INFO [STATE_MACHINE]Process [err_code=0]     [polly::StateMachine::Process():/state-machine.cc:119]
+
+09/20/25 09:39:22.853 INFO [LOG]PollySessionEnd ElapsedTime:0ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 09:39:22.853 INFO [MODEL]~Model.     [polly::Model::~Model():/model.cc:31]
+
+09/20/25 09:39:22.856 INFO [LOG]PollyStop ElapsedTime:3ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 09:39:22.857 INFO [POLLY_LOG]~SharedParameters.     [polly::SharedParameters::~SharedParameters():/shared-parameters.cc:15]
+
+09/20/25 09:39:22.857 INFO [RESOURCE_MANAGER]~ResourceManager.     [polly::ResourceManager::~ResourceManager():/resource-manager.cc:38]
+
+09/20/25 09:39:22.863 INFO [CONFIGER]~Configer.     [polly::Configer::~Configer():/configer.cc:18]
+
+09/20/25 09:39:22.863 INFO [LOG]~Log.     [polly::Log::~Log():/log.cc:80]
+
+09/20/25 19:10:23.352 INFO [LOG]Open end. [err_code=0]      [polly::Log::Open():/log.cc:101]
+
+09/20/25 19:10:23.353 INFO [LOG]PollySetParam ElapsedTime:0ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 19:10:23.353 INFO [MODEL]~Model.     [polly::Model::~Model():/model.cc:31]
+
+09/20/25 19:10:23.359 INFO [LOG]PollyStop ElapsedTime:5ms     [polly::Log::LogElapsedTime():/log.cc:146]
+
+09/20/25 19:10:23.360 INFO [POLLY_LOG]~SharedParameters.     [polly::SharedParameters::~SharedParameters():/shared-parameters.cc:15]
+
+09/20/25 19:10:23.360 INFO [RESOURCE_MANAGER]~ResourceManager.     [polly::ResourceManager::~ResourceManager():/resource-manager.cc:38]
+
+09/20/25 19:10:23.368 INFO [CONFIGER]~Configer.     [polly::Configer::~Configer():/configer.cc:18]
+
+09/20/25 19:10:23.368 INFO [LOG]~Log.     [polly::Log::~Log():/log.cc:80]
+
